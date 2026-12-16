@@ -1,0 +1,40 @@
+clips: ['gA_1_s1_2019-03-08T09;31;15+01;00_rgb_mosaic.avi', 'gA_1_s2_2019-03-08T09;21;03+01;00_rgb_mosaic.avi']
+{
+  "om": "/mnt/e61/workspace/dmd/model/yolov8n.om",
+  "n_clips": 2,
+  "target_fps": 30.0,
+  "seconds": 60.1,
+  "frames_arrived": 3589,
+  "frames_done": 980,
+  "frames_dropped_overwrite": 2607,
+  "drop_rate_pct": 72.64,
+  "throughput_fps_total": 16.31,
+  "throughput_fps_per_stream": 8.15,
+  "realtime_achieved_pct": 27.18,
+  "stage_ms": {
+    "pre": {
+      "mean": 26.15,
+      "p95": 56.14
+    },
+    "infer": {
+      "mean": 26.35,
+      "p95": 39.58
+    },
+    "post": {
+      "mean": 8.77,
+      "p95": 20.75
+    },
+    "e2e": {
+      "mean": 61.28,
+      "p95": 106.17
+    }
+  },
+  "e2e_latency_ms": {
+    "p50": 51.85,
+    "p95": 106.17,
+    "p99": 123.26
+  },
+  "supply_fps_per_stream": 58.74,
+  "decode_ms_mean": 13.32,
+  "producer_errors": []
+}

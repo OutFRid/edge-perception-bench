@@ -1,0 +1,35 @@
+===== A) acl.rt 里与 context 相关的 API =====
+acl.rt context APIs: ['create_context', 'destroy_context', 'get_context', 'set_context']
+acl.mdl load APIs: ['__loader__', 'load_from_file', 'load_from_file_with_mem', 'load_from_mem', 'load_from_mem_with_mem', 'load_with_config', 'unload']
+
+===== B) r14_latency_ext.json 条目 =====
+type: list len: 1
+  tag=v8n_fp32 keys=['om', 'tag', 'in_bytes', 'out_bytes', 'iters_per_round', 'rounds', 'warmup', 'compute_ms', 'h2d_ms', 'd2h_ms']
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+TypeError: object of type 'int' has no len()
+
+===== C) r13_latency_v2.py 主循环打印逻辑（200-230 行）=====
+    ap.add_argument("--oms", nargs="*", default=None,
+                    help="覆盖默认 OM 列表，格式 path:tag")
+    args = ap.parse_args()
+
+    oms = DEFAULT_OMS
+    if args.oms:
+        oms = [tuple(s.rsplit(":", 1)) for s in args.oms]
+
+    results = []
+    for om, tag in oms:
+        if not Path(om).exists():
+            print(f"SKIP missing OM: {om}", file=sys.stderr)
+            continue
+        results.append(bench_one(om, tag, args.iters, args.rounds, args.warmup,
+                                 keep_raw=args.keep_raw))
+        p = Path(args.json)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(results, indent=2, ensure_ascii=False))
+        print(f"saved -> {p}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

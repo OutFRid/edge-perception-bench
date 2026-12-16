@@ -1,0 +1,3302 @@
+[
+  {
+    "om": "/root/epb/models/mnv3s_fp32.om",
+    "tag": "mnv3s_fp32",
+    "in_bytes": [
+      602112
+    ],
+    "out_bytes": [
+      4000
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 1.638,
+      "std": 0.477,
+      "p50": 1.596,
+      "p95": 1.686,
+      "p99": 1.829,
+      "min": 1.575,
+      "max": 12.913
+    },
+    "h2d_ms": {
+      "mean": 0.153,
+      "std": 0.025,
+      "p50": 0.146,
+      "p95": 0.174,
+      "p99": 0.328,
+      "min": 0.138,
+      "max": 0.343
+    },
+    "d2h_ms": {
+      "mean": 0.046,
+      "std": 0.008,
+      "p50": 0.043,
+      "p95": 0.058,
+      "p99": 0.08,
+      "min": 0.038,
+      "max": 0.129
+    },
+    "total_infer_ms": 1.837,
+    "fps": 544.4,
+    "cross_round_compute_std": 0.029,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 1.631,
+          "std": 0.499,
+          "p50": 1.589,
+          "p95": 1.629,
+          "p99": 1.672,
+          "min": 1.578,
+          "max": 8.643
+        },
+        "h2d_ms": {
+          "mean": 0.147,
+          "std": 0.013,
+          "p50": 0.145,
+          "p95": 0.164,
+          "p99": 0.172,
+          "min": 0.139,
+          "max": 0.308
+        },
+        "d2h_ms": {
+          "mean": 0.043,
+          "std": 0.005,
+          "p50": 0.042,
+          "p95": 0.049,
+          "p99": 0.062,
+          "min": 0.038,
+          "max": 0.097
+        },
+        "total_infer_ms": 1.821,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 1.629,
+          "std": 0.096,
+          "p50": 1.601,
+          "p95": 1.755,
+          "p99": 1.834,
+          "min": 1.578,
+          "max": 2.74
+        },
+        "h2d_ms": {
+          "mean": 0.155,
+          "std": 0.029,
+          "p50": 0.146,
+          "p95": 0.172,
+          "p99": 0.329,
+          "min": 0.14,
+          "max": 0.343
+        },
+        "d2h_ms": {
+          "mean": 0.047,
+          "std": 0.008,
+          "p50": 0.043,
+          "p95": 0.057,
+          "p99": 0.082,
+          "min": 0.039,
+          "max": 0.091
+        },
+        "total_infer_ms": 1.831,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 1.672,
+          "std": 0.8,
+          "p50": 1.602,
+          "p95": 1.708,
+          "p99": 1.739,
+          "min": 1.581,
+          "max": 12.913
+        },
+        "h2d_ms": {
+          "mean": 0.152,
+          "std": 0.018,
+          "p50": 0.147,
+          "p95": 0.171,
+          "p99": 0.214,
+          "min": 0.141,
+          "max": 0.334
+        },
+        "d2h_ms": {
+          "mean": 0.048,
+          "std": 0.01,
+          "p50": 0.044,
+          "p95": 0.062,
+          "p99": 0.071,
+          "min": 0.04,
+          "max": 0.129
+        },
+        "total_infer_ms": 1.872,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 1.598,
+          "std": 0.034,
+          "p50": 1.589,
+          "p95": 1.64,
+          "p99": 1.735,
+          "min": 1.577,
+          "max": 1.918
+        },
+        "h2d_ms": {
+          "mean": 0.148,
+          "std": 0.016,
+          "p50": 0.144,
+          "p95": 0.167,
+          "p99": 0.206,
+          "min": 0.138,
+          "max": 0.304
+        },
+        "d2h_ms": {
+          "mean": 0.044,
+          "std": 0.006,
+          "p50": 0.042,
+          "p95": 0.054,
+          "p99": 0.07,
+          "min": 0.039,
+          "max": 0.101
+        },
+        "total_infer_ms": 1.79,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 1.658,
+          "std": 0.49,
+          "p50": 1.603,
+          "p95": 1.736,
+          "p99": 1.837,
+          "min": 1.575,
+          "max": 8.507
+        },
+        "h2d_ms": {
+          "mean": 0.16,
+          "std": 0.038,
+          "p50": 0.147,
+          "p95": 0.198,
+          "p99": 0.333,
+          "min": 0.141,
+          "max": 0.338
+        },
+        "d2h_ms": {
+          "mean": 0.048,
+          "std": 0.008,
+          "p50": 0.045,
+          "p95": 0.061,
+          "p99": 0.083,
+          "min": 0.039,
+          "max": 0.092
+        },
+        "total_infer_ms": 1.866,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/mnv3s_q12.om",
+    "tag": "mnv3s_int8",
+    "in_bytes": [
+      602112
+    ],
+    "out_bytes": [
+      4000
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 1.84,
+      "std": 0.499,
+      "p50": 1.8,
+      "p95": 1.877,
+      "p99": 2.021,
+      "min": 1.762,
+      "max": 11.971
+    },
+    "h2d_ms": {
+      "mean": 0.154,
+      "std": 0.017,
+      "p50": 0.149,
+      "p95": 0.178,
+      "p99": 0.225,
+      "min": 0.141,
+      "max": 0.326
+    },
+    "d2h_ms": {
+      "mean": 0.047,
+      "std": 0.009,
+      "p50": 0.043,
+      "p95": 0.062,
+      "p99": 0.085,
+      "min": 0.039,
+      "max": 0.117
+    },
+    "total_infer_ms": 2.041,
+    "fps": 490.0,
+    "cross_round_compute_std": 0.025,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 1.826,
+          "std": 0.134,
+          "p50": 1.8,
+          "p95": 1.925,
+          "p99": 2.077,
+          "min": 1.764,
+          "max": 3.542
+        },
+        "h2d_ms": {
+          "mean": 0.154,
+          "std": 0.02,
+          "p50": 0.148,
+          "p95": 0.188,
+          "p99": 0.23,
+          "min": 0.141,
+          "max": 0.326
+        },
+        "d2h_ms": {
+          "mean": 0.047,
+          "std": 0.01,
+          "p50": 0.043,
+          "p95": 0.07,
+          "p99": 0.085,
+          "min": 0.039,
+          "max": 0.102
+        },
+        "total_infer_ms": 2.027,
+        "env_pre": {
+          "npu": {
+            "power_w": 7.9,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 7.9,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 1.856,
+          "std": 0.682,
+          "p50": 1.8,
+          "p95": 1.86,
+          "p99": 1.992,
+          "min": 1.771,
+          "max": 11.437
+        },
+        "h2d_ms": {
+          "mean": 0.157,
+          "std": 0.017,
+          "p50": 0.15,
+          "p95": 0.184,
+          "p99": 0.225,
+          "min": 0.143,
+          "max": 0.302
+        },
+        "d2h_ms": {
+          "mean": 0.047,
+          "std": 0.009,
+          "p50": 0.044,
+          "p95": 0.06,
+          "p99": 0.075,
+          "min": 0.039,
+          "max": 0.117
+        },
+        "total_infer_ms": 2.06,
+        "env_pre": {
+          "npu": {
+            "power_w": 7.9,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 1.86,
+          "std": 0.719,
+          "p50": 1.805,
+          "p95": 1.851,
+          "p99": 1.927,
+          "min": 1.771,
+          "max": 11.971
+        },
+        "h2d_ms": {
+          "mean": 0.155,
+          "std": 0.016,
+          "p50": 0.149,
+          "p95": 0.176,
+          "p99": 0.216,
+          "min": 0.144,
+          "max": 0.306
+        },
+        "d2h_ms": {
+          "mean": 0.047,
+          "std": 0.008,
+          "p50": 0.044,
+          "p95": 0.062,
+          "p99": 0.069,
+          "min": 0.04,
+          "max": 0.102
+        },
+        "total_infer_ms": 2.062,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 1.854,
+          "std": 0.494,
+          "p50": 1.803,
+          "p95": 1.875,
+          "p99": 2.025,
+          "min": 1.768,
+          "max": 8.544
+        },
+        "h2d_ms": {
+          "mean": 0.153,
+          "std": 0.015,
+          "p50": 0.149,
+          "p95": 0.168,
+          "p99": 0.204,
+          "min": 0.143,
+          "max": 0.305
+        },
+        "d2h_ms": {
+          "mean": 0.047,
+          "std": 0.008,
+          "p50": 0.045,
+          "p95": 0.06,
+          "p99": 0.072,
+          "min": 0.04,
+          "max": 0.095
+        },
+        "total_infer_ms": 2.054,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 1.803,
+          "std": 0.041,
+          "p50": 1.792,
+          "p95": 1.859,
+          "p99": 1.96,
+          "min": 1.762,
+          "max": 2.144
+        },
+        "h2d_ms": {
+          "mean": 0.153,
+          "std": 0.017,
+          "p50": 0.148,
+          "p95": 0.174,
+          "p99": 0.209,
+          "min": 0.142,
+          "max": 0.312
+        },
+        "d2h_ms": {
+          "mean": 0.046,
+          "std": 0.008,
+          "p50": 0.043,
+          "p95": 0.06,
+          "p99": 0.079,
+          "min": 0.039,
+          "max": 0.098
+        },
+        "total_infer_ms": 2.002,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/mnt/e61/workspace/dmd/model/yolov8n.om",
+    "tag": "v8n_fp32",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 12.872,
+      "std": 0.929,
+      "p50": 12.728,
+      "p95": 13.049,
+      "p99": 17.477,
+      "min": 12.457,
+      "max": 23.985
+    },
+    "h2d_ms": {
+      "mean": 0.936,
+      "std": 0.086,
+      "p50": 0.921,
+      "p95": 1.056,
+      "p99": 1.205,
+      "min": 0.734,
+      "max": 2.424
+    },
+    "d2h_ms": {
+      "mean": 1.28,
+      "std": 0.261,
+      "p50": 1.154,
+      "p95": 1.731,
+      "p99": 1.879,
+      "min": 0.971,
+      "max": 2.41
+    },
+    "total_infer_ms": 15.088,
+    "fps": 66.3,
+    "cross_round_compute_std": 0.072,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 12.786,
+          "std": 0.398,
+          "p50": 12.714,
+          "p95": 13.013,
+          "p99": 13.726,
+          "min": 12.517,
+          "max": 17.806
+        },
+        "h2d_ms": {
+          "mean": 0.936,
+          "std": 0.053,
+          "p50": 0.918,
+          "p95": 1.049,
+          "p99": 1.144,
+          "min": 0.867,
+          "max": 1.194
+        },
+        "d2h_ms": {
+          "mean": 1.26,
+          "std": 0.254,
+          "p50": 1.146,
+          "p95": 1.744,
+          "p99": 1.87,
+          "min": 0.984,
+          "max": 1.902
+        },
+        "total_infer_ms": 14.982,
+        "env_pre": {
+          "npu": {
+            "power_w": 7.9,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 12.978,
+          "std": 1.201,
+          "p50": 12.766,
+          "p95": 13.208,
+          "p99": 20.241,
+          "min": 12.533,
+          "max": 23.985
+        },
+        "h2d_ms": {
+          "mean": 0.951,
+          "std": 0.097,
+          "p50": 0.933,
+          "p95": 1.126,
+          "p99": 1.341,
+          "min": 0.759,
+          "max": 1.625
+        },
+        "d2h_ms": {
+          "mean": 1.37,
+          "std": 0.266,
+          "p50": 1.333,
+          "p95": 1.731,
+          "p99": 1.877,
+          "min": 0.999,
+          "max": 1.99
+        },
+        "total_infer_ms": 15.299,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 38.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 38.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 12.901,
+          "std": 1.09,
+          "p50": 12.739,
+          "p95": 13.016,
+          "p99": 17.477,
+          "min": 12.53,
+          "max": 23.014
+        },
+        "h2d_ms": {
+          "mean": 0.951,
+          "std": 0.126,
+          "p50": 0.921,
+          "p95": 1.146,
+          "p99": 1.235,
+          "min": 0.839,
+          "max": 2.424
+        },
+        "d2h_ms": {
+          "mean": 1.289,
+          "std": 0.277,
+          "p50": 1.165,
+          "p95": 1.795,
+          "p99": 1.941,
+          "min": 0.987,
+          "max": 2.41
+        },
+        "total_infer_ms": 15.141,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 12.851,
+          "std": 0.837,
+          "p50": 12.71,
+          "p95": 13.06,
+          "p99": 14.823,
+          "min": 12.457,
+          "max": 22.637
+        },
+        "h2d_ms": {
+          "mean": 0.915,
+          "std": 0.081,
+          "p50": 0.916,
+          "p95": 1.042,
+          "p99": 1.15,
+          "min": 0.734,
+          "max": 1.212
+        },
+        "d2h_ms": {
+          "mean": 1.238,
+          "std": 0.237,
+          "p50": 1.119,
+          "p95": 1.667,
+          "p99": 1.76,
+          "min": 0.971,
+          "max": 1.775
+        },
+        "total_infer_ms": 15.004,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 38.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 12.842,
+          "std": 0.907,
+          "p50": 12.694,
+          "p95": 13.003,
+          "p99": 17.469,
+          "min": 12.558,
+          "max": 23.109
+        },
+        "h2d_ms": {
+          "mean": 0.927,
+          "std": 0.04,
+          "p50": 0.919,
+          "p95": 1.001,
+          "p99": 1.05,
+          "min": 0.798,
+          "max": 1.086
+        },
+        "d2h_ms": {
+          "mean": 1.244,
+          "std": 0.248,
+          "p50": 1.129,
+          "p95": 1.725,
+          "p99": 1.845,
+          "min": 0.99,
+          "max": 1.974
+        },
+        "total_infer_ms": 15.013,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8n_h1_head.om",
+    "tag": "v8n_h1_head",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 12.381,
+      "std": 0.932,
+      "p50": 12.195,
+      "p95": 12.539,
+      "p99": 17.511,
+      "min": 12.155,
+      "max": 24.413
+    },
+    "h2d_ms": {
+      "mean": 0.751,
+      "std": 0.046,
+      "p50": 0.744,
+      "p95": 0.805,
+      "p99": 0.941,
+      "min": 0.546,
+      "max": 1.041
+    },
+    "d2h_ms": {
+      "mean": 1.159,
+      "std": 0.273,
+      "p50": 1.014,
+      "p95": 1.671,
+      "p99": 1.783,
+      "min": 0.925,
+      "max": 1.968
+    },
+    "total_infer_ms": 14.291,
+    "fps": 70.0,
+    "cross_round_compute_std": 0.029,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 12.412,
+          "std": 0.968,
+          "p50": 12.191,
+          "p95": 12.505,
+          "p99": 17.525,
+          "min": 12.16,
+          "max": 20.667
+        },
+        "h2d_ms": {
+          "mean": 0.75,
+          "std": 0.038,
+          "p50": 0.742,
+          "p95": 0.798,
+          "p99": 0.941,
+          "min": 0.656,
+          "max": 0.988
+        },
+        "d2h_ms": {
+          "mean": 1.154,
+          "std": 0.268,
+          "p50": 1.008,
+          "p95": 1.648,
+          "p99": 1.678,
+          "min": 0.927,
+          "max": 1.716
+        },
+        "total_infer_ms": 14.316,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 12.367,
+          "std": 0.998,
+          "p50": 12.193,
+          "p95": 12.489,
+          "p99": 16.582,
+          "min": 12.161,
+          "max": 24.413
+        },
+        "h2d_ms": {
+          "mean": 0.752,
+          "std": 0.038,
+          "p50": 0.744,
+          "p95": 0.803,
+          "p99": 0.84,
+          "min": 0.566,
+          "max": 1.005
+        },
+        "d2h_ms": {
+          "mean": 1.13,
+          "std": 0.254,
+          "p50": 1.002,
+          "p95": 1.65,
+          "p99": 1.7,
+          "min": 0.925,
+          "max": 1.711
+        },
+        "total_infer_ms": 14.249,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 12.341,
+          "std": 0.726,
+          "p50": 12.196,
+          "p95": 12.518,
+          "p99": 14.982,
+          "min": 12.163,
+          "max": 20.519
+        },
+        "h2d_ms": {
+          "mean": 0.743,
+          "std": 0.055,
+          "p50": 0.742,
+          "p95": 0.801,
+          "p99": 0.948,
+          "min": 0.546,
+          "max": 0.98
+        },
+        "d2h_ms": {
+          "mean": 1.169,
+          "std": 0.278,
+          "p50": 1.02,
+          "p95": 1.688,
+          "p99": 1.765,
+          "min": 0.94,
+          "max": 1.892
+        },
+        "total_infer_ms": 14.253,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 12.383,
+          "std": 0.975,
+          "p50": 12.188,
+          "p95": 12.502,
+          "p99": 17.638,
+          "min": 12.155,
+          "max": 20.536
+        },
+        "h2d_ms": {
+          "mean": 0.746,
+          "std": 0.037,
+          "p50": 0.742,
+          "p95": 0.799,
+          "p99": 0.822,
+          "min": 0.55,
+          "max": 0.835
+        },
+        "d2h_ms": {
+          "mean": 1.135,
+          "std": 0.263,
+          "p50": 1.001,
+          "p95": 1.664,
+          "p99": 1.707,
+          "min": 0.931,
+          "max": 1.794
+        },
+        "total_infer_ms": 14.264,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 12.404,
+          "std": 0.975,
+          "p50": 12.207,
+          "p95": 12.582,
+          "p99": 17.228,
+          "min": 12.164,
+          "max": 21.531
+        },
+        "h2d_ms": {
+          "mean": 0.765,
+          "std": 0.055,
+          "p50": 0.75,
+          "p95": 0.871,
+          "p99": 1.012,
+          "min": 0.625,
+          "max": 1.041
+        },
+        "d2h_ms": {
+          "mean": 1.209,
+          "std": 0.298,
+          "p50": 1.048,
+          "p95": 1.764,
+          "p99": 1.904,
+          "min": 0.933,
+          "max": 1.968
+        },
+        "total_infer_ms": 14.378,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8n_h2_p5_head.om",
+    "tag": "v8n_h2_p5head",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 12.195,
+      "std": 0.946,
+      "p50": 12.026,
+      "p95": 12.331,
+      "p99": 16.26,
+      "min": 11.974,
+      "max": 27.0
+    },
+    "h2d_ms": {
+      "mean": 0.749,
+      "std": 0.056,
+      "p50": 0.744,
+      "p95": 0.818,
+      "p99": 0.945,
+      "min": 0.557,
+      "max": 1.061
+    },
+    "d2h_ms": {
+      "mean": 1.172,
+      "std": 0.275,
+      "p50": 1.028,
+      "p95": 1.681,
+      "p99": 1.789,
+      "min": 0.917,
+      "max": 1.901
+    },
+    "total_infer_ms": 14.116,
+    "fps": 70.8,
+    "cross_round_compute_std": 0.044,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 12.165,
+          "std": 1.101,
+          "p50": 12.013,
+          "p95": 12.297,
+          "p99": 12.369,
+          "min": 11.98,
+          "max": 27.0
+        },
+        "h2d_ms": {
+          "mean": 0.746,
+          "std": 0.038,
+          "p50": 0.74,
+          "p95": 0.799,
+          "p99": 0.815,
+          "min": 0.576,
+          "max": 0.945
+        },
+        "d2h_ms": {
+          "mean": 1.146,
+          "std": 0.262,
+          "p50": 1.016,
+          "p95": 1.667,
+          "p99": 1.713,
+          "min": 0.928,
+          "max": 1.753
+        },
+        "total_infer_ms": 14.057,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.2,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 12.239,
+          "std": 1.002,
+          "p50": 12.032,
+          "p95": 12.312,
+          "p99": 18.72,
+          "min": 11.974,
+          "max": 20.066
+        },
+        "h2d_ms": {
+          "mean": 0.762,
+          "std": 0.055,
+          "p50": 0.746,
+          "p95": 0.883,
+          "p99": 0.947,
+          "min": 0.597,
+          "max": 1.011
+        },
+        "d2h_ms": {
+          "mean": 1.181,
+          "std": 0.278,
+          "p50": 1.039,
+          "p95": 1.677,
+          "p99": 1.85,
+          "min": 0.925,
+          "max": 1.901
+        },
+        "total_infer_ms": 14.182,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 12.168,
+          "std": 0.857,
+          "p50": 12.021,
+          "p95": 12.311,
+          "p99": 13.68,
+          "min": 11.98,
+          "max": 22.331
+        },
+        "h2d_ms": {
+          "mean": 0.752,
+          "std": 0.038,
+          "p50": 0.744,
+          "p95": 0.8,
+          "p99": 0.901,
+          "min": 0.639,
+          "max": 0.936
+        },
+        "d2h_ms": {
+          "mean": 1.15,
+          "std": 0.262,
+          "p50": 1.016,
+          "p95": 1.658,
+          "p99": 1.703,
+          "min": 0.922,
+          "max": 1.725
+        },
+        "total_infer_ms": 14.07,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 12.156,
+          "std": 0.454,
+          "p50": 12.039,
+          "p95": 12.36,
+          "p99": 15.51,
+          "min": 11.979,
+          "max": 15.902
+        },
+        "h2d_ms": {
+          "mean": 0.746,
+          "std": 0.071,
+          "p50": 0.748,
+          "p95": 0.83,
+          "p99": 0.963,
+          "min": 0.557,
+          "max": 1.061
+        },
+        "d2h_ms": {
+          "mean": 1.217,
+          "std": 0.289,
+          "p50": 1.07,
+          "p95": 1.719,
+          "p99": 1.748,
+          "min": 0.935,
+          "max": 1.844
+        },
+        "total_infer_ms": 14.119,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.3,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 12.245,
+          "std": 1.153,
+          "p50": 12.025,
+          "p95": 12.344,
+          "p99": 17.709,
+          "min": 11.983,
+          "max": 22.649
+        },
+        "h2d_ms": {
+          "mean": 0.739,
+          "std": 0.065,
+          "p50": 0.74,
+          "p95": 0.808,
+          "p99": 0.947,
+          "min": 0.564,
+          "max": 1.009
+        },
+        "d2h_ms": {
+          "mean": 1.165,
+          "std": 0.281,
+          "p50": 1.017,
+          "p95": 1.697,
+          "p99": 1.801,
+          "min": 0.917,
+          "max": 1.873
+        },
+        "total_infer_ms": 14.149,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.4,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.2,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8n_h4_stem.om",
+    "tag": "v8n_h4_stem",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 11.482,
+      "std": 0.996,
+      "p50": 11.298,
+      "p95": 11.621,
+      "p99": 17.005,
+      "min": 11.238,
+      "max": 26.745
+    },
+    "h2d_ms": {
+      "mean": 0.81,
+      "std": 0.045,
+      "p50": 0.806,
+      "p95": 0.884,
+      "p99": 0.97,
+      "min": 0.647,
+      "max": 1.069
+    },
+    "d2h_ms": {
+      "mean": 1.157,
+      "std": 0.268,
+      "p50": 1.029,
+      "p95": 1.654,
+      "p99": 1.801,
+      "min": 0.905,
+      "max": 2.569
+    },
+    "total_infer_ms": 13.449,
+    "fps": 74.4,
+    "cross_round_compute_std": 0.056,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 11.471,
+          "std": 0.784,
+          "p50": 11.303,
+          "p95": 11.641,
+          "p99": 15.171,
+          "min": 11.247,
+          "max": 19.489
+        },
+        "h2d_ms": {
+          "mean": 0.813,
+          "std": 0.051,
+          "p50": 0.806,
+          "p95": 0.918,
+          "p99": 0.989,
+          "min": 0.673,
+          "max": 1.0
+        },
+        "d2h_ms": {
+          "mean": 1.198,
+          "std": 0.274,
+          "p50": 1.068,
+          "p95": 1.711,
+          "p99": 1.826,
+          "min": 0.907,
+          "max": 1.892
+        },
+        "total_infer_ms": 13.482,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.9,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 11.425,
+          "std": 0.836,
+          "p50": 11.298,
+          "p95": 11.582,
+          "p99": 11.655,
+          "min": 11.245,
+          "max": 22.001
+        },
+        "h2d_ms": {
+          "mean": 0.815,
+          "std": 0.043,
+          "p50": 0.807,
+          "p95": 0.915,
+          "p99": 0.961,
+          "min": 0.704,
+          "max": 1.0
+        },
+        "d2h_ms": {
+          "mean": 1.145,
+          "std": 0.258,
+          "p50": 1.022,
+          "p95": 1.648,
+          "p99": 1.759,
+          "min": 0.909,
+          "max": 1.847
+        },
+        "total_infer_ms": 13.385,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 11.458,
+          "std": 0.779,
+          "p50": 11.288,
+          "p95": 11.654,
+          "p99": 17.114,
+          "min": 11.241,
+          "max": 18.328
+        },
+        "h2d_ms": {
+          "mean": 0.809,
+          "std": 0.034,
+          "p50": 0.806,
+          "p95": 0.858,
+          "p99": 0.905,
+          "min": 0.764,
+          "max": 1.069
+        },
+        "d2h_ms": {
+          "mean": 1.163,
+          "std": 0.291,
+          "p50": 1.009,
+          "p95": 1.67,
+          "p99": 1.841,
+          "min": 0.912,
+          "max": 2.569
+        },
+        "total_infer_ms": 13.43,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 11.575,
+          "std": 1.515,
+          "p50": 11.293,
+          "p95": 11.597,
+          "p99": 19.377,
+          "min": 11.238,
+          "max": 26.745
+        },
+        "h2d_ms": {
+          "mean": 0.801,
+          "std": 0.049,
+          "p50": 0.802,
+          "p95": 0.864,
+          "p99": 0.932,
+          "min": 0.647,
+          "max": 1.0
+        },
+        "d2h_ms": {
+          "mean": 1.131,
+          "std": 0.256,
+          "p50": 1.001,
+          "p95": 1.646,
+          "p99": 1.728,
+          "min": 0.915,
+          "max": 1.827
+        },
+        "total_infer_ms": 13.507,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 11.48,
+          "std": 0.87,
+          "p50": 11.301,
+          "p95": 11.627,
+          "p99": 16.855,
+          "min": 11.238,
+          "max": 19.096
+        },
+        "h2d_ms": {
+          "mean": 0.81,
+          "std": 0.046,
+          "p50": 0.805,
+          "p95": 0.902,
+          "p99": 0.95,
+          "min": 0.682,
+          "max": 1.023
+        },
+        "d2h_ms": {
+          "mean": 1.148,
+          "std": 0.259,
+          "p50": 1.032,
+          "p95": 1.636,
+          "p99": 1.795,
+          "min": 0.905,
+          "max": 1.859
+        },
+        "total_infer_ms": 13.438,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8n_q12.om",
+    "tag": "v8n_int8_coco12",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 11.608,
+      "std": 1.056,
+      "p50": 11.415,
+      "p95": 11.722,
+      "p99": 18.587,
+      "min": 11.357,
+      "max": 22.127
+    },
+    "h2d_ms": {
+      "mean": 0.934,
+      "std": 0.155,
+      "p50": 0.922,
+      "p95": 1.012,
+      "p99": 1.139,
+      "min": 0.764,
+      "max": 5.02
+    },
+    "d2h_ms": {
+      "mean": 1.139,
+      "std": 0.267,
+      "p50": 1.001,
+      "p95": 1.64,
+      "p99": 1.768,
+      "min": 0.912,
+      "max": 2.083
+    },
+    "total_infer_ms": 13.681,
+    "fps": 73.1,
+    "cross_round_compute_std": 0.035,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 11.582,
+          "std": 0.891,
+          "p50": 11.419,
+          "p95": 11.779,
+          "p99": 13.758,
+          "min": 11.357,
+          "max": 20.811
+        },
+        "h2d_ms": {
+          "mean": 0.932,
+          "std": 0.084,
+          "p50": 0.923,
+          "p95": 1.036,
+          "p99": 1.255,
+          "min": 0.764,
+          "max": 1.572
+        },
+        "d2h_ms": {
+          "mean": 1.164,
+          "std": 0.288,
+          "p50": 1.025,
+          "p95": 1.676,
+          "p99": 1.93,
+          "min": 0.913,
+          "max": 2.083
+        },
+        "total_infer_ms": 13.678,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 11.657,
+          "std": 1.222,
+          "p50": 11.42,
+          "p95": 11.708,
+          "p99": 19.706,
+          "min": 11.371,
+          "max": 22.047
+        },
+        "h2d_ms": {
+          "mean": 0.958,
+          "std": 0.292,
+          "p50": 0.928,
+          "p95": 1.024,
+          "p99": 1.142,
+          "min": 0.883,
+          "max": 5.02
+        },
+        "d2h_ms": {
+          "mean": 1.157,
+          "std": 0.272,
+          "p50": 1.018,
+          "p95": 1.648,
+          "p99": 1.791,
+          "min": 0.915,
+          "max": 1.855
+        },
+        "total_infer_ms": 13.772,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 11.587,
+          "std": 1.05,
+          "p50": 11.41,
+          "p95": 11.697,
+          "p99": 17.919,
+          "min": 11.372,
+          "max": 21.173
+        },
+        "h2d_ms": {
+          "mean": 0.922,
+          "std": 0.034,
+          "p50": 0.921,
+          "p95": 0.97,
+          "p99": 0.983,
+          "min": 0.764,
+          "max": 1.064
+        },
+        "d2h_ms": {
+          "mean": 1.118,
+          "std": 0.253,
+          "p50": 0.99,
+          "p95": 1.623,
+          "p99": 1.669,
+          "min": 0.912,
+          "max": 1.686
+        },
+        "total_infer_ms": 13.627,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 11.634,
+          "std": 1.084,
+          "p50": 11.431,
+          "p95": 11.724,
+          "p99": 17.939,
+          "min": 11.369,
+          "max": 22.127
+        },
+        "h2d_ms": {
+          "mean": 0.942,
+          "std": 0.155,
+          "p50": 0.92,
+          "p95": 1.064,
+          "p99": 1.122,
+          "min": 0.766,
+          "max": 2.959
+        },
+        "d2h_ms": {
+          "mean": 1.151,
+          "std": 0.262,
+          "p50": 1.028,
+          "p95": 1.64,
+          "p99": 1.74,
+          "min": 0.914,
+          "max": 1.809
+        },
+        "total_infer_ms": 13.727,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 11.579,
+          "std": 1.016,
+          "p50": 11.401,
+          "p95": 11.691,
+          "p99": 18.006,
+          "min": 11.373,
+          "max": 21.593
+        },
+        "h2d_ms": {
+          "mean": 0.917,
+          "std": 0.043,
+          "p50": 0.918,
+          "p95": 0.971,
+          "p99": 1.013,
+          "min": 0.777,
+          "max": 1.204
+        },
+        "d2h_ms": {
+          "mean": 1.106,
+          "std": 0.259,
+          "p50": 0.974,
+          "p95": 1.627,
+          "p99": 1.667,
+          "min": 0.914,
+          "max": 1.688
+        },
+        "total_infer_ms": 13.602,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8n_q32.om",
+    "tag": "v8n_int8_coco32",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 11.578,
+      "std": 0.84,
+      "p50": 11.42,
+      "p95": 11.713,
+      "p99": 17.302,
+      "min": 11.367,
+      "max": 21.505
+    },
+    "h2d_ms": {
+      "mean": 0.917,
+      "std": 0.055,
+      "p50": 0.913,
+      "p95": 1.016,
+      "p99": 1.115,
+      "min": 0.722,
+      "max": 1.242
+    },
+    "d2h_ms": {
+      "mean": 1.181,
+      "std": 0.257,
+      "p50": 1.059,
+      "p95": 1.654,
+      "p99": 1.789,
+      "min": 0.913,
+      "max": 1.924
+    },
+    "total_infer_ms": 13.676,
+    "fps": 73.1,
+    "cross_round_compute_std": 0.06,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 11.647,
+          "std": 1.134,
+          "p50": 11.422,
+          "p95": 11.73,
+          "p99": 19.549,
+          "min": 11.367,
+          "max": 21.505
+        },
+        "h2d_ms": {
+          "mean": 0.926,
+          "std": 0.06,
+          "p50": 0.918,
+          "p95": 1.049,
+          "p99": 1.118,
+          "min": 0.771,
+          "max": 1.242
+        },
+        "d2h_ms": {
+          "mean": 1.188,
+          "std": 0.267,
+          "p50": 1.061,
+          "p95": 1.68,
+          "p99": 1.799,
+          "min": 0.93,
+          "max": 1.834
+        },
+        "total_infer_ms": 13.761,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.2,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.9,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 11.495,
+          "std": 0.429,
+          "p50": 11.414,
+          "p95": 11.677,
+          "p99": 11.716,
+          "min": 11.369,
+          "max": 17.35
+        },
+        "h2d_ms": {
+          "mean": 0.914,
+          "std": 0.045,
+          "p50": 0.911,
+          "p95": 0.978,
+          "p99": 1.048,
+          "min": 0.722,
+          "max": 1.132
+        },
+        "d2h_ms": {
+          "mean": 1.148,
+          "std": 0.243,
+          "p50": 1.032,
+          "p95": 1.624,
+          "p99": 1.661,
+          "min": 0.924,
+          "max": 1.684
+        },
+        "total_infer_ms": 13.557,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 11.603,
+          "std": 0.836,
+          "p50": 11.43,
+          "p95": 11.73,
+          "p99": 17.206,
+          "min": 11.377,
+          "max": 18.712
+        },
+        "h2d_ms": {
+          "mean": 0.927,
+          "std": 0.057,
+          "p50": 0.919,
+          "p95": 1.038,
+          "p99": 1.115,
+          "min": 0.738,
+          "max": 1.152
+        },
+        "d2h_ms": {
+          "mean": 1.178,
+          "std": 0.269,
+          "p50": 1.04,
+          "p95": 1.663,
+          "p99": 1.783,
+          "min": 0.929,
+          "max": 1.825
+        },
+        "total_infer_ms": 13.708,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 11.539,
+          "std": 0.538,
+          "p50": 11.414,
+          "p95": 11.707,
+          "p99": 14.344,
+          "min": 11.368,
+          "max": 17.302
+        },
+        "h2d_ms": {
+          "mean": 0.908,
+          "std": 0.062,
+          "p50": 0.905,
+          "p95": 0.981,
+          "p99": 1.127,
+          "min": 0.726,
+          "max": 1.179
+        },
+        "d2h_ms": {
+          "mean": 1.218,
+          "std": 0.265,
+          "p50": 1.104,
+          "p95": 1.654,
+          "p99": 1.8,
+          "min": 0.913,
+          "max": 1.924
+        },
+        "total_infer_ms": 13.665,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 11.607,
+          "std": 1.035,
+          "p50": 11.41,
+          "p95": 11.696,
+          "p99": 18.4,
+          "min": 11.375,
+          "max": 19.96
+        },
+        "h2d_ms": {
+          "mean": 0.91,
+          "std": 0.046,
+          "p50": 0.91,
+          "p95": 0.965,
+          "p99": 1.058,
+          "min": 0.73,
+          "max": 1.133
+        },
+        "d2h_ms": {
+          "mean": 1.171,
+          "std": 0.235,
+          "p50": 1.064,
+          "p95": 1.616,
+          "p99": 1.749,
+          "min": 0.942,
+          "max": 1.793
+        },
+        "total_infer_ms": 13.688,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/yolov8n_amct_int8.om",
+    "tag": "v8n_int8_dmd12",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 11.595,
+      "std": 0.985,
+      "p50": 11.417,
+      "p95": 11.728,
+      "p99": 16.805,
+      "min": 11.366,
+      "max": 25.36
+    },
+    "h2d_ms": {
+      "mean": 0.916,
+      "std": 0.052,
+      "p50": 0.911,
+      "p95": 0.986,
+      "p99": 1.12,
+      "min": 0.726,
+      "max": 1.281
+    },
+    "d2h_ms": {
+      "mean": 1.078,
+      "std": 0.305,
+      "p50": 0.931,
+      "p95": 1.571,
+      "p99": 1.732,
+      "min": 0.84,
+      "max": 5.687
+    },
+    "total_infer_ms": 13.589,
+    "fps": 73.6,
+    "cross_round_compute_std": 0.025,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 11.571,
+          "std": 0.915,
+          "p50": 11.406,
+          "p95": 11.686,
+          "p99": 15.088,
+          "min": 11.37,
+          "max": 21.425
+        },
+        "h2d_ms": {
+          "mean": 0.913,
+          "std": 0.034,
+          "p50": 0.908,
+          "p95": 0.952,
+          "p99": 0.97,
+          "min": 0.863,
+          "max": 1.281
+        },
+        "d2h_ms": {
+          "mean": 1.039,
+          "std": 0.25,
+          "p50": 0.91,
+          "p95": 1.551,
+          "p99": 1.579,
+          "min": 0.848,
+          "max": 1.606
+        },
+        "total_infer_ms": 13.523,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 8.9,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 11.632,
+          "std": 1.195,
+          "p50": 11.432,
+          "p95": 11.81,
+          "p99": 12.829,
+          "min": 11.369,
+          "max": 25.36
+        },
+        "h2d_ms": {
+          "mean": 0.926,
+          "std": 0.07,
+          "p50": 0.913,
+          "p95": 1.059,
+          "p99": 1.124,
+          "min": 0.751,
+          "max": 1.162
+        },
+        "d2h_ms": {
+          "mean": 1.149,
+          "std": 0.431,
+          "p50": 0.977,
+          "p95": 1.642,
+          "p99": 1.786,
+          "min": 0.851,
+          "max": 5.687
+        },
+        "total_infer_ms": 13.707,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.0,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 38.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 11.579,
+          "std": 0.838,
+          "p50": 11.411,
+          "p95": 11.715,
+          "p99": 15.528,
+          "min": 11.379,
+          "max": 20.631
+        },
+        "h2d_ms": {
+          "mean": 0.919,
+          "std": 0.044,
+          "p50": 0.911,
+          "p95": 0.972,
+          "p99": 1.077,
+          "min": 0.803,
+          "max": 1.177
+        },
+        "d2h_ms": {
+          "mean": 1.061,
+          "std": 0.258,
+          "p50": 0.926,
+          "p95": 1.55,
+          "p99": 1.602,
+          "min": 0.84,
+          "max": 1.714
+        },
+        "total_infer_ms": 13.559,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 11.583,
+          "std": 0.853,
+          "p50": 11.417,
+          "p95": 11.723,
+          "p99": 15.478,
+          "min": 11.366,
+          "max": 19.736
+        },
+        "h2d_ms": {
+          "mean": 0.912,
+          "std": 0.045,
+          "p50": 0.913,
+          "p95": 0.965,
+          "p99": 1.037,
+          "min": 0.745,
+          "max": 1.135
+        },
+        "d2h_ms": {
+          "mean": 1.061,
+          "std": 0.261,
+          "p50": 0.93,
+          "p95": 1.557,
+          "p99": 1.761,
+          "min": 0.841,
+          "max": 1.783
+        },
+        "total_infer_ms": 13.556,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 11.609,
+          "std": 1.084,
+          "p50": 11.418,
+          "p95": 11.703,
+          "p99": 18.934,
+          "min": 11.377,
+          "max": 21.927
+        },
+        "h2d_ms": {
+          "mean": 0.912,
+          "std": 0.056,
+          "p50": 0.908,
+          "p95": 0.977,
+          "p99": 1.112,
+          "min": 0.726,
+          "max": 1.154
+        },
+        "d2h_ms": {
+          "mean": 1.078,
+          "std": 0.278,
+          "p50": 0.924,
+          "p95": 1.571,
+          "p99": 1.732,
+          "min": 0.841,
+          "max": 1.76
+        },
+        "total_infer_ms": 13.599,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.1,
+            "temp_c": 39.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8s_fp32.om",
+    "tag": "v8s_fp32",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 25.432,
+      "std": 1.026,
+      "p50": 25.266,
+      "p95": 25.619,
+      "p99": 31.627,
+      "min": 24.956,
+      "max": 36.802
+    },
+    "h2d_ms": {
+      "mean": 1.574,
+      "std": 0.159,
+      "p50": 1.555,
+      "p95": 1.709,
+      "p99": 1.845,
+      "min": 1.426,
+      "max": 5.79
+    },
+    "d2h_ms": {
+      "mean": 1.517,
+      "std": 0.09,
+      "p50": 1.488,
+      "p95": 1.677,
+      "p99": 1.779,
+      "min": 1.327,
+      "max": 1.932
+    },
+    "total_infer_ms": 28.523,
+    "fps": 35.1,
+    "cross_round_compute_std": 0.062,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 25.518,
+          "std": 1.424,
+          "p50": 25.27,
+          "p95": 25.693,
+          "p99": 35.117,
+          "min": 25.022,
+          "max": 36.802
+        },
+        "h2d_ms": {
+          "mean": 1.567,
+          "std": 0.097,
+          "p50": 1.546,
+          "p95": 1.699,
+          "p99": 1.802,
+          "min": 1.442,
+          "max": 2.328
+        },
+        "d2h_ms": {
+          "mean": 1.516,
+          "std": 0.086,
+          "p50": 1.493,
+          "p95": 1.673,
+          "p99": 1.731,
+          "min": 1.393,
+          "max": 1.779
+        },
+        "total_infer_ms": 28.601,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.5,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 25.404,
+          "std": 0.856,
+          "p50": 25.267,
+          "p95": 25.656,
+          "p99": 26.694,
+          "min": 25.079,
+          "max": 34.985
+        },
+        "h2d_ms": {
+          "mean": 1.599,
+          "std": 0.312,
+          "p50": 1.563,
+          "p95": 1.767,
+          "p99": 1.896,
+          "min": 1.442,
+          "max": 5.79
+        },
+        "d2h_ms": {
+          "mean": 1.528,
+          "std": 0.099,
+          "p50": 1.497,
+          "p95": 1.701,
+          "p99": 1.806,
+          "min": 1.38,
+          "max": 1.841
+        },
+        "total_infer_ms": 28.531,
+        "env_pre": {
+          "npu": {
+            "power_w": 10.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 25.389,
+          "std": 0.915,
+          "p50": 25.257,
+          "p95": 25.553,
+          "p99": 29.509,
+          "min": 24.956,
+          "max": 36.533
+        },
+        "h2d_ms": {
+          "mean": 1.563,
+          "std": 0.072,
+          "p50": 1.553,
+          "p95": 1.675,
+          "p99": 1.778,
+          "min": 1.439,
+          "max": 1.808
+        },
+        "d2h_ms": {
+          "mean": 1.51,
+          "std": 0.085,
+          "p50": 1.48,
+          "p95": 1.671,
+          "p99": 1.705,
+          "min": 1.389,
+          "max": 1.791
+        },
+        "total_infer_ms": 28.462,
+        "env_pre": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 25.477,
+          "std": 1.091,
+          "p50": 25.28,
+          "p95": 25.603,
+          "p99": 31.627,
+          "min": 25.008,
+          "max": 34.333
+        },
+        "h2d_ms": {
+          "mean": 1.576,
+          "std": 0.09,
+          "p50": 1.559,
+          "p95": 1.733,
+          "p99": 1.852,
+          "min": 1.435,
+          "max": 1.915
+        },
+        "d2h_ms": {
+          "mean": 1.517,
+          "std": 0.086,
+          "p50": 1.483,
+          "p95": 1.663,
+          "p99": 1.707,
+          "min": 1.327,
+          "max": 1.861
+        },
+        "total_infer_ms": 28.57,
+        "env_pre": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 25.373,
+          "std": 0.691,
+          "p50": 25.253,
+          "p95": 25.601,
+          "p99": 29.422,
+          "min": 25.007,
+          "max": 32.218
+        },
+        "h2d_ms": {
+          "mean": 1.567,
+          "std": 0.081,
+          "p50": 1.551,
+          "p95": 1.694,
+          "p99": 1.803,
+          "min": 1.426,
+          "max": 1.838
+        },
+        "d2h_ms": {
+          "mean": 1.514,
+          "std": 0.09,
+          "p50": 1.484,
+          "p95": 1.668,
+          "p99": 1.8,
+          "min": 1.387,
+          "max": 1.932
+        },
+        "total_infer_ms": 28.454,
+        "env_pre": {
+          "npu": {
+            "power_w": 10.0,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 10.1,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  },
+  {
+    "om": "/root/epb/models/r14_yolov8s_q12.om",
+    "tag": "v8s_int8_coco12",
+    "in_bytes": [
+      4915200
+    ],
+    "out_bytes": [
+      2822400
+    ],
+    "iters_per_round": 200,
+    "rounds": 5,
+    "warmup": 50,
+    "compute_ms": {
+      "mean": 21.908,
+      "std": 0.744,
+      "p50": 21.815,
+      "p95": 22.127,
+      "p99": 23.527,
+      "min": 21.588,
+      "max": 37.458
+    },
+    "h2d_ms": {
+      "mean": 1.61,
+      "std": 0.397,
+      "p50": 1.58,
+      "p95": 1.737,
+      "p99": 1.91,
+      "min": 1.444,
+      "max": 13.753
+    },
+    "d2h_ms": {
+      "mean": 1.535,
+      "std": 0.083,
+      "p50": 1.521,
+      "p95": 1.676,
+      "p99": 1.799,
+      "min": 1.153,
+      "max": 1.925
+    },
+    "total_infer_ms": 25.053,
+    "fps": 39.9,
+    "cross_round_compute_std": 0.04,
+    "rounds_detail": [
+      {
+        "round": 0,
+        "compute_ms": {
+          "mean": 21.845,
+          "std": 0.131,
+          "p50": 21.817,
+          "p95": 22.108,
+          "p99": 22.15,
+          "min": 21.628,
+          "max": 22.153
+        },
+        "h2d_ms": {
+          "mean": 1.589,
+          "std": 0.093,
+          "p50": 1.564,
+          "p95": 1.724,
+          "p99": 1.905,
+          "min": 1.454,
+          "max": 1.918
+        },
+        "d2h_ms": {
+          "mean": 1.536,
+          "std": 0.079,
+          "p50": 1.519,
+          "p95": 1.671,
+          "p99": 1.79,
+          "min": 1.402,
+          "max": 1.907
+        },
+        "total_infer_ms": 24.97,
+        "env_pre": {
+          "npu": {
+            "power_w": 8.4,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 1,
+        "compute_ms": {
+          "mean": 21.905,
+          "std": 0.433,
+          "p50": 21.822,
+          "p95": 22.146,
+          "p99": 23.639,
+          "min": 21.603,
+          "max": 26.51
+        },
+        "h2d_ms": {
+          "mean": 1.609,
+          "std": 0.121,
+          "p50": 1.593,
+          "p95": 1.761,
+          "p99": 1.975,
+          "min": 1.455,
+          "max": 2.537
+        },
+        "d2h_ms": {
+          "mean": 1.543,
+          "std": 0.092,
+          "p50": 1.524,
+          "p95": 1.712,
+          "p99": 1.877,
+          "min": 1.398,
+          "max": 1.925
+        },
+        "total_infer_ms": 25.057,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 2,
+        "compute_ms": {
+          "mean": 21.904,
+          "std": 0.804,
+          "p50": 21.8,
+          "p95": 22.114,
+          "p99": 23.037,
+          "min": 21.588,
+          "max": 32.855
+        },
+        "h2d_ms": {
+          "mean": 1.591,
+          "std": 0.083,
+          "p50": 1.572,
+          "p95": 1.716,
+          "p99": 1.75,
+          "min": 1.449,
+          "max": 1.766
+        },
+        "d2h_ms": {
+          "mean": 1.529,
+          "std": 0.075,
+          "p50": 1.524,
+          "p95": 1.662,
+          "p99": 1.706,
+          "min": 1.153,
+          "max": 1.724
+        },
+        "total_infer_ms": 25.024,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.7,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 3,
+        "compute_ms": {
+          "mean": 21.941,
+          "std": 1.187,
+          "p50": 21.796,
+          "p95": 22.11,
+          "p99": 23.527,
+          "min": 21.6,
+          "max": 37.458
+        },
+        "h2d_ms": {
+          "mean": 1.59,
+          "std": 0.085,
+          "p50": 1.575,
+          "p95": 1.725,
+          "p99": 1.751,
+          "min": 1.457,
+          "max": 1.809
+        },
+        "d2h_ms": {
+          "mean": 1.526,
+          "std": 0.075,
+          "p50": 1.512,
+          "p95": 1.654,
+          "p99": 1.728,
+          "min": 1.358,
+          "max": 1.777
+        },
+        "total_infer_ms": 25.057,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      },
+      {
+        "round": 4,
+        "compute_ms": {
+          "mean": 21.943,
+          "std": 0.713,
+          "p50": 21.823,
+          "p95": 22.151,
+          "p99": 25.133,
+          "min": 21.609,
+          "max": 29.17
+        },
+        "h2d_ms": {
+          "mean": 1.67,
+          "std": 0.866,
+          "p50": 1.595,
+          "p95": 1.767,
+          "p99": 1.948,
+          "min": 1.444,
+          "max": 13.753
+        },
+        "d2h_ms": {
+          "mean": 1.54,
+          "std": 0.089,
+          "p50": 1.522,
+          "p95": 1.694,
+          "p99": 1.834,
+          "min": 1.408,
+          "max": 1.912
+        },
+        "total_infer_ms": 25.153,
+        "env_pre": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 41.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        },
+        "env_post": {
+          "npu": {
+            "power_w": 9.6,
+            "temp_c": 40.0,
+            "aicore_pct": 0
+          },
+          "cpu": {},
+          "thermal": {},
+          "cpu_error": "FileNotFoundError(2, 'No such file or directory')"
+        }
+      }
+    ]
+  }
+]

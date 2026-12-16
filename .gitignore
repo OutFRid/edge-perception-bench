@@ -7,3 +7,8 @@
 # Python caches
 __pycache__/
 *.pyc
+
+# 原始检测结果 JSON（单文件 30~300MB，r13/r14 共 ~1.5GB，可由板端推理脚本重跑再生）
+# 入库的是评分汇总（r13_map_coco.json / r14_map_coco.json 等），不是逐框明细
+results/doc/*_coco_det_*.json
+results/doc/r13_coco_det_*.json

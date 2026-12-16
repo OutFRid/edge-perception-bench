@@ -1,0 +1,197 @@
+{
+  "rows": [
+    {
+      "om": "fp32",
+      "streams": 1,
+      "target_fps_total": 30.0,
+      "supply_fps_per_stream": 29.42,
+      "throughput_fps_total": 17.57,
+      "realtime_achieved_pct": 58.57,
+      "drop_rate_pct": 41.2,
+      "e2e_p50_ms": 50.22,
+      "e2e_p95_ms": 80.89,
+      "stage_ms": {
+        "pre": {
+          "mean": 24.5,
+          "p95": 43.01
+        },
+        "infer": {
+          "mean": 24.13,
+          "p95": 31.49
+        },
+        "post": {
+          "mean": 7.24,
+          "p95": 14.2
+        },
+        "e2e": {
+          "mean": 55.87,
+          "p95": 80.89
+        }
+      },
+      "decode_ms_mean": 10.99,
+      "bench_fps_ref": 59.2,
+      "pipeline_vs_bench_pct": 29.7
+    },
+    {
+      "om": "fp32",
+      "streams": 2,
+      "target_fps_total": 60.0,
+      "supply_fps_per_stream": 58.74,
+      "throughput_fps_total": 16.31,
+      "realtime_achieved_pct": 27.18,
+      "drop_rate_pct": 72.64,
+      "e2e_p50_ms": 51.85,
+      "e2e_p95_ms": 106.17,
+      "stage_ms": {
+        "pre": {
+          "mean": 26.15,
+          "p95": 56.14
+        },
+        "infer": {
+          "mean": 26.35,
+          "p95": 39.58
+        },
+        "post": {
+          "mean": 8.77,
+          "p95": 20.75
+        },
+        "e2e": {
+          "mean": 61.28,
+          "p95": 106.17
+        }
+      },
+      "decode_ms_mean": 13.32,
+      "bench_fps_ref": 59.2,
+      "pipeline_vs_bench_pct": 27.6
+    },
+    {
+      "om": "fp32",
+      "streams": 4,
+      "target_fps_total": 120.0,
+      "supply_fps_per_stream": 110.74,
+      "throughput_fps_total": 11.93,
+      "realtime_achieved_pct": 9.94,
+      "drop_rate_pct": 89.34,
+      "e2e_p50_ms": 67.04,
+      "e2e_p95_ms": 161.51,
+      "stage_ms": {
+        "pre": {
+          "mean": 35.7,
+          "p95": 93.33
+        },
+        "infer": {
+          "mean": 34.27,
+          "p95": 65.9
+        },
+        "post": {
+          "mean": 13.79,
+          "p95": 41.85
+        },
+        "e2e": {
+          "mean": 83.77,
+          "p95": 161.51
+        }
+      },
+      "decode_ms_mean": 17.59,
+      "bench_fps_ref": 59.2,
+      "pipeline_vs_bench_pct": 20.2
+    },
+    {
+      "om": "int8",
+      "streams": 1,
+      "target_fps_total": 30.0,
+      "supply_fps_per_stream": 29.9,
+      "throughput_fps_total": 18.65,
+      "realtime_achieved_pct": 62.18,
+      "drop_rate_pct": 38.58,
+      "e2e_p50_ms": 48.21,
+      "e2e_p95_ms": 77.57,
+      "stage_ms": {
+        "pre": {
+          "mean": 23.47,
+          "p95": 41.79
+        },
+        "infer": {
+          "mean": 22.97,
+          "p95": 30.2
+        },
+        "post": {
+          "mean": 7.0,
+          "p95": 13.74
+        },
+        "e2e": {
+          "mean": 53.45,
+          "p95": 77.57
+        }
+      },
+      "decode_ms_mean": 10.97,
+      "bench_fps_ref": 69.1,
+      "pipeline_vs_bench_pct": 27.0
+    },
+    {
+      "om": "int8",
+      "streams": 2,
+      "target_fps_total": 60.0,
+      "supply_fps_per_stream": 58.9,
+      "throughput_fps_total": 16.92,
+      "realtime_achieved_pct": 28.2,
+      "drop_rate_pct": 71.69,
+      "e2e_p50_ms": 49.95,
+      "e2e_p95_ms": 101.5,
+      "stage_ms": {
+        "pre": {
+          "mean": 25.73,
+          "p95": 57.07
+        },
+        "infer": {
+          "mean": 24.84,
+          "p95": 37.29
+        },
+        "post": {
+          "mean": 8.48,
+          "p95": 21.28
+        },
+        "e2e": {
+          "mean": 59.06,
+          "p95": 101.5
+        }
+      },
+      "decode_ms_mean": 12.88,
+      "bench_fps_ref": 69.1,
+      "pipeline_vs_bench_pct": 24.5
+    },
+    {
+      "om": "int8",
+      "streams": 4,
+      "target_fps_total": 120.0,
+      "supply_fps_per_stream": 110.91,
+      "throughput_fps_total": 12.24,
+      "realtime_achieved_pct": 10.2,
+      "drop_rate_pct": 89.09,
+      "e2e_p50_ms": 64.83,
+      "e2e_p95_ms": 158.12,
+      "stage_ms": {
+        "pre": {
+          "mean": 35.87,
+          "p95": 95.74
+        },
+        "infer": {
+          "mean": 32.71,
+          "p95": 64.89
+        },
+        "post": {
+          "mean": 13.08,
+          "p95": 43.55
+        },
+        "e2e": {
+          "mean": 81.67,
+          "p95": 158.12
+        }
+      },
+      "decode_ms_mean": 17.93,
+      "bench_fps_ref": 69.1,
+      "pipeline_vs_bench_pct": 17.7
+    }
+  ],
+  "note": "bench 口径=纯推理循环(r13 稳态 fps)；E2E=30fps 持续供帧完整流水线(decode+pre+infer+post)"
+}

@@ -1,0 +1,33 @@
+{
+  "total_layers": 64,
+  "h1_head": {
+    "fp_layers": 19,
+    "int8_layers": 45,
+    "config": "/root/r14/pareto/h1_head_config.json",
+    "sample": [
+      "/model.22/cv2.0/cv2.0.0/conv/Conv",
+      "/model.22/cv2.0/cv2.0.1/conv/Conv",
+      "/model.22/cv2.0/cv2.0.2/Conv"
+    ]
+  },
+  "h2_p5_head": {
+    "fp_layers": 31,
+    "int8_layers": 33,
+    "config": "/root/r14/pareto/h2_p5_head_config.json",
+    "sample": [
+      "/model.16/conv/Conv",
+      "/model.18/cv1/conv/Conv",
+      "/model.18/cv2/conv/Conv"
+    ]
+  },
+  "h4_stem": {
+    "fp_layers": 6,
+    "int8_layers": 58,
+    "config": "/root/r14/pareto/h4_stem_config.json",
+    "sample": [
+      "/model.0/conv/Conv",
+      "/model.1/conv/Conv",
+      "/model.2/cv1/conv/Conv"
+    ]
+  }
+}

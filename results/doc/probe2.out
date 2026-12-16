@@ -1,0 +1,60 @@
+===== A) 11 个 OM 是否在位 =====
+OK      /mnt/e61/workspace/dmd/model/yolov8n.om
+OK      /root/epb/models/yolov8n_amct_int8.om
+OK      /root/epb/models/r14_yolov8n_q12.om
+OK      /root/epb/models/r14_yolov8n_q32.om
+OK      /root/epb/models/r14_yolov8n_h1_head.om
+OK      /root/epb/models/r14_yolov8n_h2_p5_head.om
+OK      /root/epb/models/r14_yolov8n_h4_stem.om
+OK      /root/epb/models/r14_yolov8s_fp32.om
+OK      /root/epb/models/r14_yolov8s_q12.om
+OK      /root/epb/models/mnv3s_fp32.om
+OK      /root/epb/models/mnv3s_q12.om
+
+===== B) r14_latency_ext.json 键 =====
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+AttributeError: 'list' object has no attribute 'keys'
+
+===== C) phase4 serial_1way stdout（前 45 行）=====
+clips=['gA_1_s1_2019-03-08T09;31;15+01;00_rgb_mosaic.avi'] mode=serial cv2_threads=3
+Exception in thread Thread-2 (consumer_serial):
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.10/threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/epb/scripts/r14_e2e_mt.py", line 108, in consumer_serial
+    handle(got, time.perf_counter())
+  File "/root/epb/scripts/r14_e2e_mt.py", line 86, in handle
+    outputs, _ = model.execute([tensor])
+  File "/root/epb/scripts/infer_dms_pipeline.py", line 101, in execute
+    _check(ret, "malloc(in)")
+  File "/root/epb/scripts/infer_dms_pipeline.py", line 40, in _check
+    raise RuntimeError(f"ACL error {ret}: {msg}")
+RuntimeError: ACL error 107002: malloc(in)
+{
+  "om": "/root/epb/models/r14_yolov8n_q12.om",
+  "mode": "serial",
+  "cv2_threads": 3,
+  "n_clips": 1,
+  "target_fps": 30.0,
+  "seconds": 60.1,
+  "frames_arrived": 1858,
+  "frames_done": 0,
+  "frames_dropped_overwrite": 1856,
+  "drop_rate_pct": 99.89,
+  "throughput_fps_total": 0.0,
+  "throughput_fps_per_stream": 0.0,
+  "realtime_achieved_pct": 0.0,
+  "stage_ms": {},
+  "e2e_latency_ms": {
+    "p50": null,
+    "p95": null
+  },
+  "npu_lock_wait_share_pct": null,
+  "supply_fps_per_stream": 29.93,
+  "decode_ms_mean": 6.75,
+  "producer_errors": []
+}
+R14_E2E_MT_DONE

@@ -1,0 +1,93 @@
+[
+  {
+    "tag": "id100",
+    "desc": "identity (factor=1.00, 对照组)",
+    "frames": 79,
+    "cosine_mean": 0.99924,
+    "cosine_min": 0.99917,
+    "det_int8_mean": 3.62,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 0,
+    "matched_iou_mean": 0.9515,
+    "exec_int8_ms": 13.9712,
+    "person_conf_int8": 0.8119
+  },
+  {
+    "tag": "uni090",
+    "desc": "uniform x0.90",
+    "frames": 79,
+    "cosine_mean": 0.9974,
+    "cosine_min": 0.9963,
+    "det_int8_mean": 0,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 79,
+    "matched_iou_mean": null,
+    "exec_int8_ms": 13.8594,
+    "person_conf_int8": null
+  },
+  {
+    "tag": "uni095",
+    "desc": "uniform x0.95",
+    "frames": 79,
+    "cosine_mean": 0.99892,
+    "cosine_min": 0.99859,
+    "det_int8_mean": 1.95,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 2,
+    "matched_iou_mean": 0.7495,
+    "exec_int8_ms": 13.5618,
+    "person_conf_int8": 0.5803
+  },
+  {
+    "tag": "uni105",
+    "desc": "uniform x1.05",
+    "frames": 79,
+    "cosine_mean": 0.99828,
+    "cosine_min": 0.99794,
+    "det_int8_mean": 7.59,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 0,
+    "matched_iou_mean": 0.8525,
+    "exec_int8_ms": 13.6026,
+    "person_conf_int8": 0.8061
+  },
+  {
+    "tag": "uni110",
+    "desc": "uniform x1.10",
+    "frames": 79,
+    "cosine_mean": 0.98429,
+    "cosine_min": 0.97863,
+    "det_int8_mean": 11.67,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 0,
+    "matched_iou_mean": 0.5582,
+    "exec_int8_ms": 13.8271,
+    "person_conf_int8": 0.5643
+  },
+  {
+    "tag": "jit005",
+    "desc": "per-channel jitter sigma=0.05",
+    "frames": 79,
+    "cosine_mean": 0.99878,
+    "cosine_min": 0.99859,
+    "det_int8_mean": 3.2,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 0,
+    "matched_iou_mean": 0.8551,
+    "exec_int8_ms": 13.7086,
+    "person_conf_int8": 0.7844
+  },
+  {
+    "tag": "jit010",
+    "desc": "per-channel jitter sigma=0.10",
+    "frames": 79,
+    "cosine_mean": 0.99837,
+    "cosine_min": 0.99814,
+    "det_int8_mean": 2.35,
+    "det_fp32_mean": 3.87,
+    "det_int8_zero_frames": 0,
+    "matched_iou_mean": 0.756,
+    "exec_int8_ms": 13.8875,
+    "person_conf_int8": 0.7286
+  }
+]

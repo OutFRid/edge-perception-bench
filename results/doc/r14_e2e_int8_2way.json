@@ -1,0 +1,39 @@
+{
+  "om": "/root/epb/models/yolov8n_amct_int8.om",
+  "n_clips": 2,
+  "target_fps": 30.0,
+  "seconds": 60.2,
+  "frames_arrived": 3603,
+  "frames_done": 1018,
+  "frames_dropped_overwrite": 2583,
+  "drop_rate_pct": 71.69,
+  "throughput_fps_total": 16.92,
+  "throughput_fps_per_stream": 8.46,
+  "realtime_achieved_pct": 28.2,
+  "stage_ms": {
+    "pre": {
+      "mean": 25.73,
+      "p95": 57.07
+    },
+    "infer": {
+      "mean": 24.84,
+      "p95": 37.29
+    },
+    "post": {
+      "mean": 8.48,
+      "p95": 21.28
+    },
+    "e2e": {
+      "mean": 59.06,
+      "p95": 101.5
+    }
+  },
+  "e2e_latency_ms": {
+    "p50": 49.95,
+    "p95": 101.5,
+    "p99": 116.34
+  },
+  "supply_fps_per_stream": 58.9,
+  "decode_ms_mean": 12.88,
+  "producer_errors": []
+}

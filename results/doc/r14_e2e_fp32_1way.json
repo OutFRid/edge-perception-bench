@@ -1,0 +1,39 @@
+{
+  "om": "/mnt/e61/workspace/dmd/model/yolov8n.om",
+  "n_clips": 1,
+  "target_fps": 30.0,
+  "seconds": 60.0,
+  "frames_arrived": 1796,
+  "frames_done": 1055,
+  "frames_dropped_overwrite": 740,
+  "drop_rate_pct": 41.2,
+  "throughput_fps_total": 17.57,
+  "throughput_fps_per_stream": 17.57,
+  "realtime_achieved_pct": 58.57,
+  "stage_ms": {
+    "pre": {
+      "mean": 24.5,
+      "p95": 43.01
+    },
+    "infer": {
+      "mean": 24.13,
+      "p95": 31.49
+    },
+    "post": {
+      "mean": 7.24,
+      "p95": 14.2
+    },
+    "e2e": {
+      "mean": 55.87,
+      "p95": 80.89
+    }
+  },
+  "e2e_latency_ms": {
+    "p50": 50.22,
+    "p95": 80.89,
+    "p99": 92.7
+  },
+  "supply_fps_per_stream": 29.42,
+  "decode_ms_mean": 10.99,
+  "producer_errors": []
+}
