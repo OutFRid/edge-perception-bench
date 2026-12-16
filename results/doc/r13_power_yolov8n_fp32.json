@@ -1,0 +1,427 @@
+[
+  {
+    "om": "/mnt/e61/workspace/dmd/model/yolov8n.om",
+    "tag": "yolov8n_fp32",
+    "seconds": 600.5,
+    "total_frames": 35524,
+    "samples": [
+      {
+        "t_sec": 10.0,
+        "window_fps": 62.0,
+        "power_w": 9.7,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 20.5,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 51.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 30.9,
+        "window_fps": 59.8,
+        "power_w": 9.6,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 41.4,
+        "window_fps": 59.0,
+        "power_w": 9.6,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 51.9,
+        "window_fps": 59.2,
+        "power_w": 9.6,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 62.4,
+        "window_fps": 59.1,
+        "power_w": 9.6,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 72.8,
+        "window_fps": 59.7,
+        "power_w": 9.6,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 83.3,
+        "window_fps": 59.2,
+        "power_w": 9.7,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 93.8,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 104.3,
+        "window_fps": 59.0,
+        "power_w": 9.6,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 114.8,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 125.3,
+        "window_fps": 58.9,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 135.7,
+        "window_fps": 58.0,
+        "power_w": 9.8,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 146.3,
+        "window_fps": 59.0,
+        "power_w": 9.6,
+        "temp_c": 52.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 156.7,
+        "window_fps": 59.6,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 167.2,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 177.7,
+        "window_fps": 59.0,
+        "power_w": 9.6,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 188.2,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 198.7,
+        "window_fps": 59.5,
+        "power_w": 9.6,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 209.2,
+        "window_fps": 58.8,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 219.7,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 230.1,
+        "window_fps": 59.6,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 240.6,
+        "window_fps": 59.5,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 251.1,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 261.6,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 272.1,
+        "window_fps": 58.9,
+        "power_w": 9.6,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 282.6,
+        "window_fps": 59.3,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 293.1,
+        "window_fps": 59.2,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 303.5,
+        "window_fps": 59.7,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 314.0,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 324.4,
+        "window_fps": 59.7,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 334.9,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 345.4,
+        "window_fps": 59.2,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 355.8,
+        "window_fps": 59.5,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 366.3,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 376.8,
+        "window_fps": 59.2,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 387.3,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 397.7,
+        "window_fps": 59.6,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 408.1,
+        "window_fps": 59.5,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 418.7,
+        "window_fps": 58.9,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 429.1,
+        "window_fps": 59.4,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 439.5,
+        "window_fps": 59.6,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 449.9,
+        "window_fps": 59.6,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 460.4,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 470.9,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 481.3,
+        "window_fps": 59.7,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 491.8,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 502.3,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 512.8,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 523.2,
+        "window_fps": 59.6,
+        "power_w": 9.6,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 533.7,
+        "window_fps": 59.6,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 544.2,
+        "window_fps": 58.9,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 554.7,
+        "window_fps": 58.9,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 565.2,
+        "window_fps": 58.9,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 575.7,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 586.2,
+        "window_fps": 59.1,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 596.7,
+        "window_fps": 59.0,
+        "power_w": 9.7,
+        "temp_c": 54.0,
+        "aicore_pct": 0
+      },
+      {
+        "t_sec": 600.0,
+        "window_fps": 52.5,
+        "power_w": 9.5,
+        "temp_c": 53.0,
+        "aicore_pct": 0
+      }
+    ],
+    "post_idle": {
+      "power_w": 9.5,
+      "temp_c": 54.0,
+      "aicore_pct": 0
+    },
+    "steady_fps": 59.0,
+    "fps_drift_pct": 16.1,
+    "mean_power_w": 9.69,
+    "mj_per_frame": 164.24,
+    "temp_start_c": 52.0,
+    "temp_end_c": 53.0
+  }
+]

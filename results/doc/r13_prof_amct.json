@@ -1,0 +1,248 @@
+{
+  "model": "yolov8n.om (FP32 OM, HW:3519 / Ascend310B3)",
+  "single_forward": {
+    "num_ops": 128,
+    "total_task_time_ms": 11.037,
+    "by_pipe_ms": {
+      "vec": 2.212,
+      "mac": 1.389,
+      "mte1": 0.43,
+      "mte2": 1.947,
+      "mte3": 1.537,
+      "fixpipe": 0.56
+    },
+    "top15_ops": [
+      {
+        "op": "/model.0/conv/Conv/model.0/act/Sigmoid/model.0/act/Mul",
+        "type": "Conv2D",
+        "dur_us": 1316.4,
+        "aicore_us": 559.6,
+        "vec_us": 121.7,
+        "mac_us": 92.6,
+        "mte2_us": 497.2,
+        "fixpipe_us": 188.6
+      },
+      {
+        "op": "/model.22/dfl/Softmax",
+        "type": "SoftmaxV2",
+        "dur_us": 808.5,
+        "aicore_us": 343.4,
+        "vec_us": 342.1,
+        "mac_us": 0.0,
+        "mte2_us": 25.0,
+        "fixpipe_us": 0.0
+      },
+      {
+        "op": "trans_TransData_1",
+        "type": "TransData",
+        "dur_us": 767.4,
+        "aicore_us": 325.9,
+        "vec_us": 129.6,
+        "mac_us": 0.0,
+        "mte2_us": 129.9,
+        "fixpipe_us": 0.0
+      },
+      {
+        "op": "/model.1/conv/Conv/model.1/act/Sigmoid/model.1/act/Mul/model.2/cv1/conv/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 424.0,
+        "aicore_us": 179.8,
+        "vec_us": 76.3,
+        "mac_us": 87.1,
+        "mte2_us": 86.4,
+        "fixpipe_us": 14.4
+      },
+      {
+        "op": "trans_Cast_0",
+        "type": "Cast",
+        "dur_us": 346.9,
+        "aicore_us": 147.0,
+        "vec_us": 21.1,
+        "mac_us": 0.0,
+        "mte2_us": 144.9,
+        "fixpipe_us": 0.0
+      },
+      {
+        "op": "/model.2/cv2/conv/Convfunction_graph_1//model.2/cv2/conv/Conv/model.2/cv2/conv/Convfunction_graph_1//model.2/cv2/conv/Conv_pass.1/model.2/cv2/act/Sigmoid/model.2/cv2/act/Mul/model.3/conv/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 267.9,
+        "aicore_us": 113.4,
+        "vec_us": 76.9,
+        "mac_us": 96.6,
+        "mte2_us": 14.1,
+        "fixpipe_us": 20.2
+      },
+      {
+        "op": "/model.22/cv3.0/cv3.0.1/conv/Convfunction_graph_32//model.22/cv3.0/cv3.0.1/conv/Conv/model.22/cv3.0/cv3.0.1/conv/Convfunction_graph_32//model.22/cv3.0/cv3.0.1/conv/Conv_pass.1/model.22/cv3.0/cv3.0.1/act/Sigmoid/model.22/cv3.0/cv3.0.1/act/Mul/model.22/cv3.0/cv3.0.2/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 240.0,
+        "aicore_us": 101.5,
+        "vec_us": 54.3,
+        "mac_us": 84.8,
+        "mte2_us": 53.5,
+        "fixpipe_us": 19.4
+      },
+      {
+        "op": "trans_Cast_760",
+        "type": "Cast",
+        "dur_us": 222.7,
+        "aicore_us": 94.2,
+        "vec_us": 12.0,
+        "mac_us": 0.0,
+        "mte2_us": 52.9,
+        "fixpipe_us": 0.0
+      },
+      {
+        "op": "/model.15/cv1/conv/Conv.quant",
+        "type": "AscendQuant",
+        "dur_us": 211.9,
+        "aicore_us": 89.6,
+        "vec_us": 49.6,
+        "mac_us": 0.0,
+        "mte2_us": 49.4,
+        "fixpipe_us": 0.0
+      },
+      {
+        "op": "/model.2/cv1/conv/Convfunction_graph_0//model.2/cv1/conv/Conv/model.2/cv1/conv/Convfunction_graph_0//model.2/cv1/conv/Conv_pass.1/model.2/cv1/act/Sigmoid/model.2/cv1/act/Mul",
+        "type": "Conv2D",
+        "dur_us": 185.4,
+        "aicore_us": 78.3,
+        "vec_us": 60.2,
+        "mac_us": 68.6,
+        "mte2_us": 13.6,
+        "fixpipe_us": 15.2
+      },
+      {
+        "op": "/model.22/cv3.0/cv3.0.0/conv/Convfunction_graph_31//model.22/cv3.0/cv3.0.0/conv/Conv/model.22/cv3.0/cv3.0.0/conv/Convfunction_graph_31//model.22/cv3.0/cv3.0.0/conv/Conv_pass.1/model.22/cv3.0/cv3.0.0/act/Sigmoid/model.22/cv3.0/cv3.0.0/act/Mul/model.22/cv3.0/cv3.0.1/conv/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 174.5,
+        "aicore_us": 73.7,
+        "vec_us": 55.4,
+        "mac_us": 53.3,
+        "mte2_us": 15.9,
+        "fixpipe_us": 18.7
+      },
+      {
+        "op": "/model.2/cv2/conv/Conv.quant",
+        "type": "AscendQuant",
+        "dur_us": 146.9,
+        "aicore_us": 61.9,
+        "vec_us": 58.1,
+        "mac_us": 0.0,
+        "mte2_us": 48.1,
+        "fixpipe_us": 0.0
+      },
+      {
+        "op": "/model.22/cv2.0/cv2.0.0/conv/Convfunction_graph_34//model.22/cv2.0/cv2.0.0/conv/Conv/model.22/cv2.0/cv2.0.0/conv/Convfunction_graph_34//model.22/cv2.0/cv2.0.0/conv/Conv_pass.1/model.22/cv2.0/cv2.0.0/act/Sigmoid/model.22/cv2.0/cv2.0.0/act/Mul/model.22/cv2.0/cv2.0.1/conv/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 146.2,
+        "aicore_us": 61.6,
+        "vec_us": 38.5,
+        "mac_us": 48.8,
+        "mte2_us": 7.2,
+        "fixpipe_us": 7.0
+      },
+      {
+        "op": "/model.3/conv/Convfunction_graph_2//model.3/conv/Conv/model.3/conv/Convfunction_graph_2//model.3/conv/Conv_pass.1/model.3/act/Sigmoid/model.3/act/Mul/model.4/cv1/conv/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 143.8,
+        "aicore_us": 60.6,
+        "vec_us": 38.6,
+        "mac_us": 46.8,
+        "mte2_us": 6.9,
+        "fixpipe_us": 7.0
+      },
+      {
+        "op": "/model.22/cv2.0/cv2.0.1/conv/Convfunction_graph_35//model.22/cv2.0/cv2.0.1/conv/Conv/model.22/cv2.0/cv2.0.1/conv/Convfunction_graph_35//model.22/cv2.0/cv2.0.1/conv/Conv_pass.1/model.22/cv2.0/cv2.0.1/act/Sigmoid/model.22/cv2.0/cv2.0.1/act/Mul/model.22/cv2.0/cv2.0.2/Conv.quant",
+        "type": "Conv2D",
+        "dur_us": 137.5,
+        "aicore_us": 58.0,
+        "vec_us": 38.5,
+        "mac_us": 48.8,
+        "mte2_us": 3.8,
+        "fixpipe_us": 7.0
+      }
+    ],
+    "by_op_type": {
+      "Conv2D": {
+        "count": 64,
+        "total_ms": 6.002
+      },
+      "AscendQuant": {
+        "count": 24,
+        "total_ms": 1.278
+      },
+      "TransData": {
+        "count": 9,
+        "total_ms": 1.145
+      },
+      "SoftmaxV2": {
+        "count": 1,
+        "total_ms": 0.808
+      },
+      "ConcatD": {
+        "count": 10,
+        "total_ms": 0.65
+      },
+      "Cast": {
+        "count": 2,
+        "total_ms": 0.57
+      },
+      "Add": {
+        "count": 7,
+        "total_ms": 0.182
+      },
+      "Sigmoid": {
+        "count": 1,
+        "total_ms": 0.116
+      },
+      "ResizeNearestNeighborV2": {
+        "count": 2,
+        "total_ms": 0.111
+      },
+      "Transpose": {
+        "count": 1,
+        "total_ms": 0.105
+      },
+      "MaxPoolV3": {
+        "count": 3,
+        "total_ms": 0.046
+      },
+      "StridedSliceD": {
+        "count": 2,
+        "total_ms": 0.011
+      },
+      "Mul": {
+        "count": 1,
+        "total_ms": 0.007
+      },
+      "Sub": {
+        "count": 1,
+        "total_ms": 0.006
+      }
+    }
+  },
+  "runtime_api": [
+    {
+      "api": "DevMalloc",
+      "level": "runtime",
+      "total_us": "525.666",
+      "count": "5",
+      "avg_us": "105.1332",
+      "max_us": "288.541"
+    },
+    {
+      "api": "MemCopySync",
+      "level": "runtime",
+      "total_us": "1467.979",
+      "count": "129",
+      "avg_us": "11.3797",
+      "max_us": "1345.562"
+    }
+  ],
+  "npu_memory_mib": {
+    "base_used": 2069,
+    "peak_used_samples": 2345,
+    "samples": 14
+  }
+}

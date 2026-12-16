@@ -1,0 +1,62 @@
+[
+  {
+    "tag": "amct",
+    "mAP_50_95": 36.1,
+    "mAP_50": 51.2,
+    "mAP_75": 39.43,
+    "AP_small": 17.07,
+    "AP_medium": 39.52,
+    "AP_large": 51.73,
+    "n_dets": 872227
+  },
+  {
+    "tag": "amct_person_only",
+    "mAP_50_95": 52.07,
+    "mAP_50": 76.33,
+    "mAP_75": 55.91,
+    "AP_small": 27.83,
+    "AP_medium": 61.09,
+    "AP_large": 76.29,
+    "n_dets": 872227
+  },
+  {
+    "tag": "fp32",
+    "mAP_50_95": 36.74,
+    "mAP_50": 51.69,
+    "mAP_75": 39.97,
+    "AP_small": 17.77,
+    "AP_medium": 40.51,
+    "AP_large": 51.91,
+    "n_dets": 860939
+  },
+  {
+    "tag": "fp32_person_only",
+    "mAP_50_95": 52.73,
+    "mAP_50": 76.92,
+    "mAP_75": 56.77,
+    "AP_small": 28.69,
+    "AP_medium": 62.06,
+    "AP_large": 76.56,
+    "n_dets": 860939
+  },
+  {
+    "tag": "modelslim",
+    "mAP_50_95": 0.0,
+    "mAP_50": 0.0,
+    "mAP_75": 0.0,
+    "AP_small": 0.0,
+    "AP_medium": 0.0,
+    "AP_large": 0.0,
+    "n_dets": 74795
+  },
+  {
+    "tag": "modelslim_person_only",
+    "mAP_50_95": 0.0,
+    "mAP_50": 0.0,
+    "mAP_75": 0.0,
+    "AP_small": 0.0,
+    "AP_medium": 0.0,
+    "AP_large": 0.0,
+    "n_dets": 74795
+  }
+]

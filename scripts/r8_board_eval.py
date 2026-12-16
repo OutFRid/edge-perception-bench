@@ -50,6 +50,18 @@ def pick_clips(n):
     return picked[:n]
 
 
+def pick_frames(n, per_clip=1):
+    """R13 扩展口径：每 clip 取 per_clip 帧（首帧 + 均分时点），凑足 n 帧。"""
+    clips = sorted(glob.glob(f"{DMD_ROOT}/*/*/*/*_mosaic.avi"))
+    out = []
+    for c in clips:
+        for fi in range(per_clip):
+            out.append((c, fi * 100))   # 帧索引偏移 0/100/200...
+        if len(out) >= n:
+            break
+    return out[:n]
+
+
 def iou(a, b):
     ax1, ay1, ax2, ay2 = a
     bx1, by1, bx2, by2 = b
@@ -65,13 +77,18 @@ def main():
     ap.add_argument("--fp32", required=True)
     ap.add_argument("--int8", required=True)
     ap.add_argument("--n-frames", type=int, default=16)
+    ap.add_argument("--frames-per-clip", type=int, default=1,
+                    help=">1 时每 clip 取多帧（R13 扩展 ≥200 帧口径）")
     ap.add_argument("--json", default="/root/epb/results/r8_board_eval.json")
     args = ap.parse_args()
 
-    clips = pick_clips(args.n_frames)
-    print(f"clips picked: {len(clips)}")
-    for c in clips:
-        print(f"  {c}")
+    if args.frames_per_clip > 1:
+        frames = pick_frames(args.n_frames, args.frames_per_clip)
+        print(f"frames picked: {len(frames)} (from {len(set(c for c, _ in frames))} clips)")
+    else:
+        clips = pick_clips(args.n_frames)
+        print(f"clips picked: {len(clips)}")
+        frames = [(c, 0) for c in clips]
 
     pre = LetterboxPreprocess(imgsz=640)
     post = YoloV8Postprocess(conf=0.25, iou=0.45)
@@ -89,8 +106,10 @@ def main():
     t_exec_fp, t_exec_qt = [], []
     per_frame = []
 
-    for ci, clip in enumerate(clips):
+    for ci, (clip, fidx) in enumerate(frames):
         cap = cv2.VideoCapture(clip)
+        if fidx:
+            cap.set(cv2.CAP_PROP_POS_FRAMES, fidx)
         ok, frame = cap.read()
         cap.release()
         if not ok:
@@ -122,34 +141,37 @@ def main():
         t_exec_fp.append(tf["execute"] + tf["sync"])
         t_exec_qt.append(tq["execute"] + tq["sync"])
         per_frame.append({
-            "clip": clip, "cosine": round(cos, 5),
+            "clip": clip, "frame_idx": fidx, "cosine": round(cos, 5),
             "det_fp32": len(df), "det_int8": len(dq),
             "exec_fp32_ms": round(tf["execute"] + tf["sync"], 3),
             "exec_int8_ms": round(tq["execute"] + tq["sync"], 3),
         })
-        print(f"[{ci + 1}/{len(clips)}] cos={cos:.5f} det FP32={len(df)} INT8={len(dq)} "
+        print(f"[{ci + 1}/{len(frames)}] cos={cos:.5f} det FP32={len(df)} INT8={len(dq)} "
               f"exec FP32={tf['execute'] + tf['sync']:.2f}ms INT8={tq['execute'] + tq['sync']:.2f}ms")
 
     m_fp.destroy(); m_qt.destroy(); ctx.destroy()
+
+    def _mean(x):
+        return round(statistics.mean(x), 4) if x else None
 
     out = {
         "eval_frames": len(cosines),
         "models": {"fp32": args.fp32, "int8": args.int8},
         "accuracy": {
-            "output_cosine_mean": round(statistics.mean(cosines), 5),
-            "output_cosine_min": round(min(cosines), 5),
-            "det_count_mean": {"fp32": round(statistics.mean(det_fp), 2),
-                               "int8": round(statistics.mean(det_qt), 2)},
-            "person_conf_mean": {"fp32": round(statistics.mean(conf_fp), 4),
-                                 "int8": round(statistics.mean(conf_qt), 4)},
-            "matched_box_iou_mean": round(statistics.mean(match_iou), 4),
-            "matched_box_iou_min": round(min(match_iou), 3),
+            "output_cosine_mean": _mean(cosines),
+            "output_cosine_min": round(min(cosines), 5) if cosines else None,
+            "det_count_mean": {"fp32": _mean(det_fp),
+                               "int8": _mean(det_qt)},
+            "person_conf_mean": {"fp32": _mean(conf_fp),
+                                 "int8": _mean(conf_qt)},
+            "matched_box_iou_mean": _mean(match_iou),
+            "matched_box_iou_min": round(min(match_iou), 3) if match_iou else None,
         },
         "board_exec_ms": {
-            "fp32": {"mean": round(statistics.mean(t_exec_fp), 3),
-                     "median": round(statistics.median(t_exec_fp), 3)},
-            "int8": {"mean": round(statistics.mean(t_exec_qt), 3),
-                     "median": round(statistics.median(t_exec_qt), 3)},
+            "fp32": {"mean": _mean(t_exec_fp),
+                     "median": round(statistics.median(t_exec_fp), 3) if t_exec_fp else None},
+            "int8": {"mean": _mean(t_exec_qt),
+                     "median": round(statistics.median(t_exec_qt), 3) if t_exec_qt else None},
         },
         "per_frame": per_frame,
     }

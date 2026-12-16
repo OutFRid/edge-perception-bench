@@ -1,0 +1,100 @@
+[
+  {
+    "tag": "yolov8n_fp32",
+    "seconds": 600.5,
+    "total_frames": 35524,
+    "fps_first3": [
+      62.0,
+      59.1,
+      59.8
+    ],
+    "steady_fps": 59.2,
+    "steady_fps_raw_field": 59.0,
+    "fps_min_max": [
+      58.0,
+      59.8
+    ],
+    "fps_min_max_raw": [
+      52.5,
+      62.0
+    ],
+    "fps_drift_pct": 3.0,
+    "fps_drift_pct_raw_field": 16.1,
+    "mean_power_w": 9.68,
+    "mj_per_frame": 163.42,
+    "temp_c": [
+      52.0,
+      54.0,
+      53.0
+    ],
+    "temp_distinct": [
+      51.0,
+      52.0,
+      53.0,
+      54.0
+    ],
+    "power_distinct": [
+      9.5,
+      9.6,
+      9.7,
+      9.8
+    ],
+    "power_w_range": [
+      9.5,
+      9.8
+    ],
+    "post_idle_w": 9.5,
+    "idle_baseline_w": 7.715,
+    "dynamic_power_w": 1.96,
+    "mj_per_frame_dynamic": 33.16,
+    "n_samples": 58
+  },
+  {
+    "tag": "yolov8n_int8_amct",
+    "seconds": 600.4,
+    "total_frames": 41394,
+    "fps_first3": [
+      72.2,
+      68.7,
+      68.6
+    ],
+    "steady_fps": 69.1,
+    "steady_fps_raw_field": 68.9,
+    "fps_min_max": [
+      68.4,
+      69.6
+    ],
+    "fps_min_max_raw": [
+      62.8,
+      72.2
+    ],
+    "fps_drift_pct": 1.7,
+    "fps_drift_pct_raw_field": 13.7,
+    "mean_power_w": 9.6,
+    "mj_per_frame": 139.0,
+    "temp_c": [
+      54.0,
+      55.0,
+      54.0
+    ],
+    "temp_distinct": [
+      53.0,
+      54.0,
+      55.0
+    ],
+    "power_distinct": [
+      9.5,
+      9.6,
+      9.7
+    ],
+    "power_w_range": [
+      9.5,
+      9.7
+    ],
+    "post_idle_w": 9.5,
+    "idle_baseline_w": 7.715,
+    "dynamic_power_w": 1.89,
+    "mj_per_frame_dynamic": 27.31,
+    "n_samples": 58
+  }
+]

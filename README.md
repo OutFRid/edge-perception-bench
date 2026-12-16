@@ -85,6 +85,10 @@ edge-perception-bench/
 ├── docs/
 │   ├── 项目日历.md            # 周度排期 + 进度追踪（每周更新）
 │   ├── 技术路线.md            # 方法论 + 学习资源索引
+│   ├── 一帧图的旅程-ACL推理数据流.md   # 六阶段数据流心智模型
+│   ├── PTQ量化-精度延时权衡.md      # 量化策略决策规则
+│   ├── DVPP生命周期精读.md          # device 侧图像处理与对齐约束
+│   ├── 跨平台映射表-ACL-TensorRT-SNPE.md  # 三家边缘栈概念与 profiling 工具对照
 │   ├── DK网络持久化配置.md    # usb0 静态 IP 持久化根因与方案
 │   └── weekly/                # 每周一条周志
 ├── scripts/

@@ -1,0 +1,53 @@
+[
+  {
+    "source": "r8_board_eval_amct.json",
+    "label": "AMCT · R8 16帧口径",
+    "eval_frames": 16,
+    "cosine_mean": 0.99871,
+    "cosine_min": 0.99866,
+    "cosine_p5": 0.99866,
+    "cosine_median": 0.99871,
+    "det_mean_fp32": 1.69,
+    "det_mean_int8": 1.69,
+    "person_conf_fp32": 0.8011,
+    "person_conf_int8": 0.7794,
+    "matched_iou_mean": 0.973,
+    "matched_iou_min": 0.933,
+    "exec_ms_fp32": 13.051,
+    "exec_ms_int8": 12.03
+  },
+  {
+    "source": "r13_dmd237_amct.json",
+    "label": "AMCT · R13 237帧口径",
+    "eval_frames": 237,
+    "cosine_mean": 0.9987,
+    "cosine_min": 0.99859,
+    "cosine_p5": 0.99866,
+    "cosine_median": 0.99874,
+    "det_mean_fp32": 4.0675,
+    "det_mean_int8": 3.7511,
+    "person_conf_fp32": 0.7879,
+    "person_conf_int8": 0.7737,
+    "matched_iou_mean": 0.9354,
+    "matched_iou_min": 0.0,
+    "exec_ms_fp32": 13.1533,
+    "exec_ms_int8": 11.7815
+  },
+  {
+    "source": "r13_dmd237_modelslim.json",
+    "label": "modelslim · R13 237帧口径",
+    "eval_frames": 237,
+    "cosine_mean": 0.9719,
+    "cosine_min": 0.96995,
+    "cosine_p5": 0.9709,
+    "cosine_median": 0.97188,
+    "det_mean_fp32": 4.0675,
+    "det_mean_int8": 1,
+    "person_conf_fp32": 0.7879,
+    "person_conf_int8": 0.721,
+    "matched_iou_mean": 0.0,
+    "matched_iou_min": 0.0,
+    "exec_ms_fp32": 13.0215,
+    "exec_ms_int8": 10.9071
+  }
+]
