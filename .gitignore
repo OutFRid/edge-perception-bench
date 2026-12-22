@@ -13,3 +13,4 @@ __pycache__/
 results/doc/*_coco_det_*.json
 results/doc/r13_coco_det_*.json
 results/doc/r12_fp16_det/
+results/doc/r15_ca_det/
