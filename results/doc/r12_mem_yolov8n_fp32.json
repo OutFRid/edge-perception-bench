@@ -1,0 +1,98 @@
+{
+  "round": "R12",
+  "date": "2026-12-22",
+  "tag": "yolov8n_fp32",
+  "om": "/mnt/e61/workspace/dmd/model/yolov8n.om",
+  "om_file_mb": 6.85,
+  "iters": 600,
+  "warmup": 50,
+  "exec_seconds": 9.7,
+  "fps": 61.9,
+  "input_bytes": [
+    4915200
+  ],
+  "output_bytes": [
+    2822400
+  ],
+  "device_mem_mb": {
+    "total": 3513,
+    "idle_before_init": 1629,
+    "after_acl_init": 1805,
+    "after_model_load": 1857,
+    "peak_during_exec": 1870,
+    "after_unload": 1827,
+    "delta_load_minus_idle": 228,
+    "delta_peak_minus_idle": 241
+  },
+  "host_mem_kb": {
+    "before_init": {
+      "VmHWM": 102168,
+      "VmRSS": 102168
+    },
+    "during_exec": {
+      "VmHWM": 374500,
+      "VmRSS": 374500
+    },
+    "vmhwm_peak": 374500
+  },
+  "device_sample_interval_sec": 0.2,
+  "device_samples": [
+    {
+      "t_sec": 0.57,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 1.27,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 2.08,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 2.82,
+      "device_used_mb": 1868
+    },
+    {
+      "t_sec": 3.5,
+      "device_used_mb": 1868
+    },
+    {
+      "t_sec": 4.39,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 5.19,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 5.89,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 6.58,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 7.3,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 8.0,
+      "device_used_mb": 1870
+    },
+    {
+      "t_sec": 8.84,
+      "device_used_mb": 1869
+    },
+    {
+      "t_sec": 9.54,
+      "device_used_mb": 1869
+    }
+  ],
+  "caveats": [
+    "npu-smi Memory-Usage is whole-device (runtime reserved + other processes), 1 MB resolution; only in-process deltas are attributable to this model",
+    "0.2 s polling may miss sub-interval spikes; reported peak is a lower bound",
+    "host VmHWM is process-lifetime peak RSS, includes numpy/ACL libs, not model-only"
+  ]
+}

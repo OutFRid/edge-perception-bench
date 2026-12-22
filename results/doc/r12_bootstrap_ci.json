@@ -1,0 +1,222 @@
+{
+  "round": "R12",
+  "date": "2026-12-22",
+  "method": "percentile bootstrap on per-iteration compute_ms",
+  "metric_definition": "compute_ms = aclmdlExecute synchronous call, pure inference (excludes h2d/d2h)",
+  "reps": 2000,
+  "seed": 20261222,
+  "coverage_limit": "only yolov8n fp32/fp16/int8_amct/int8_modelslim/ca_sppf have raw samples (1000 each); other models in the 11-model matrix store aggregates only",
+  "models": {
+    "yolov8n_fp32": {
+      "source_file": "results/doc/r13_lat_yolov8n_fp32.json",
+      "n_samples": 1000,
+      "om": "/mnt/e61/workspace/dmd/model/yolov8n.om",
+      "iters_per_round": 200,
+      "rounds": 5,
+      "bootstrap": {
+        "mean": {
+          "point": 12.9677,
+          "ci95_low": 12.9113,
+          "ci95_high": 13.0336,
+          "ci95_width": 0.1223
+        },
+        "p50": {
+          "point": 12.812,
+          "ci95_low": 12.805,
+          "ci95_high": 12.825,
+          "ci95_width": 0.02
+        },
+        "p95": {
+          "point": 13.103,
+          "ci95_low": 13.08,
+          "ci95_high": 13.1392,
+          "ci95_width": 0.0592
+        },
+        "p99": {
+          "point": 19.8681,
+          "ci95_low": 13.555,
+          "ci95_high": 21.2135,
+          "ci95_width": 7.6585
+        }
+      }
+    },
+    "yolov8n_fp16": {
+      "source_file": "results/doc/r13_lat_yolov8n_fp16.json",
+      "n_samples": 1000,
+      "om": "/root/epb/models/yolov8n_fp16.om",
+      "iters_per_round": 200,
+      "rounds": 5,
+      "bootstrap": {
+        "mean": {
+          "point": 11.5527,
+          "ci95_low": 11.4945,
+          "ci95_high": 11.6225,
+          "ci95_width": 0.1281
+        },
+        "p50": {
+          "point": 11.36,
+          "ci95_low": 11.357,
+          "ci95_high": 11.364,
+          "ci95_width": 0.007
+        },
+        "p95": {
+          "point": 11.668,
+          "ci95_low": 11.654,
+          "ci95_high": 11.694,
+          "ci95_width": 0.04
+        },
+        "p99": {
+          "point": 18.2672,
+          "ci95_low": 14.5377,
+          "ci95_high": 18.917,
+          "ci95_width": 4.3793
+        }
+      }
+    },
+    "yolov8n_int8_amct": {
+      "source_file": "results/doc/r13_lat_yolov8n_int8_amct.json",
+      "n_samples": 1000,
+      "om": "/root/epb/models/yolov8n_amct_int8.om",
+      "iters_per_round": 200,
+      "rounds": 5,
+      "bootstrap": {
+        "mean": {
+          "point": 11.6609,
+          "ci95_low": 11.5968,
+          "ci95_high": 11.7336,
+          "ci95_width": 0.1368
+        },
+        "p50": {
+          "point": 11.452,
+          "ci95_low": 11.449,
+          "ci95_high": 11.455,
+          "ci95_width": 0.006
+        },
+        "p95": {
+          "point": 11.7681,
+          "ci95_low": 11.7461,
+          "ci95_high": 11.8042,
+          "ci95_width": 0.0581
+        },
+        "p99": {
+          "point": 19.1926,
+          "ci95_low": 15.2143,
+          "ci95_high": 20.4741,
+          "ci95_width": 5.2598
+        }
+      }
+    },
+    "yolov8n_int8_modelslim": {
+      "source_file": "results/doc/r13_lat_yolov8n_int8_modelslim.json",
+      "n_samples": 1000,
+      "om": "/root/epb/models/yolov8n_s3_int8.om",
+      "iters_per_round": 200,
+      "rounds": 5,
+      "bootstrap": {
+        "mean": {
+          "point": 10.7748,
+          "ci95_low": 10.7187,
+          "ci95_high": 10.8356,
+          "ci95_width": 0.1169
+        },
+        "p50": {
+          "point": 10.607,
+          "ci95_low": 10.604,
+          "ci95_high": 10.611,
+          "ci95_width": 0.007
+        },
+        "p95": {
+          "point": 10.8962,
+          "ci95_low": 10.838,
+          "ci95_high": 10.9257,
+          "ci95_width": 0.0877
+        },
+        "p99": {
+          "point": 16.3191,
+          "ci95_low": 13.286,
+          "ci95_high": 19.122,
+          "ci95_width": 5.836
+        }
+      }
+    },
+    "yolov8n_ca_sppf": {
+      "source_file": "results/doc/r13_lat_yolov8n_ca_sppf.json",
+      "n_samples": 1000,
+      "om": "/root/epb/models/yolov8n_ca_sppf.om",
+      "iters_per_round": 200,
+      "rounds": 5,
+      "bootstrap": {
+        "mean": {
+          "point": 12.9848,
+          "ci95_low": 12.944,
+          "ci95_high": 13.0346,
+          "ci95_width": 0.0906
+        },
+        "p50": {
+          "point": 12.8905,
+          "ci95_low": 12.884,
+          "ci95_high": 12.897,
+          "ci95_width": 0.013
+        },
+        "p95": {
+          "point": 13.165,
+          "ci95_low": 13.1452,
+          "ci95_high": 13.1871,
+          "ci95_width": 0.0419
+        },
+        "p99": {
+          "point": 14.6796,
+          "ci95_low": 13.259,
+          "ci95_high": 18.319,
+          "ci95_width": 5.06
+        }
+      }
+    }
+  },
+  "speedup_ratio_ci": {
+    "yolov8n_fp16": {
+      "definition": "p50(fp32) / p50(candidate), >1 means candidate faster",
+      "point": 1.1278,
+      "ci95_low": 1.127,
+      "ci95_high": 1.129,
+      "speedup_pct_point": 12.78,
+      "speedup_pct_ci95": [
+        12.7,
+        12.9
+      ]
+    },
+    "yolov8n_int8_amct": {
+      "definition": "p50(fp32) / p50(candidate), >1 means candidate faster",
+      "point": 1.1188,
+      "ci95_low": 1.1181,
+      "ci95_high": 1.12,
+      "speedup_pct_point": 11.88,
+      "speedup_pct_ci95": [
+        11.81,
+        12.0
+      ]
+    },
+    "yolov8n_int8_modelslim": {
+      "definition": "p50(fp32) / p50(candidate), >1 means candidate faster",
+      "point": 1.2079,
+      "ci95_low": 1.207,
+      "ci95_high": 1.2092,
+      "speedup_pct_point": 20.79,
+      "speedup_pct_ci95": [
+        20.7,
+        20.92
+      ]
+    }
+  },
+  "ca_overhead_ratio_ci": {
+    "definition": "p50(ca_sppf) / p50(fp32), >1 means CA adds latency",
+    "point": 1.0061,
+    "ci95_low": 1.005,
+    "ci95_high": 1.0069,
+    "overhead_pct_point": 0.61,
+    "overhead_pct_ci95": [
+      0.5,
+      0.69
+    ]
+  }
+}

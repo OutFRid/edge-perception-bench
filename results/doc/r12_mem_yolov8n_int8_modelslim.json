@@ -1,0 +1,90 @@
+{
+  "round": "R12",
+  "date": "2026-12-22",
+  "tag": "yolov8n_int8_modelslim",
+  "om": "/root/epb/models/yolov8n_s3_int8.om",
+  "om_file_mb": 4.46,
+  "iters": 600,
+  "warmup": 50,
+  "exec_seconds": 7.93,
+  "fps": 75.7,
+  "input_bytes": [
+    4915200
+  ],
+  "output_bytes": [
+    2822400
+  ],
+  "device_mem_mb": {
+    "total": 3513,
+    "idle_before_init": 1630,
+    "after_acl_init": 1807,
+    "after_model_load": 1854,
+    "peak_during_exec": 1865,
+    "after_unload": 1825,
+    "delta_load_minus_idle": 224,
+    "delta_peak_minus_idle": 235
+  },
+  "host_mem_kb": {
+    "before_init": {
+      "VmHWM": 102164,
+      "VmRSS": 102164
+    },
+    "during_exec": {
+      "VmHWM": 372128,
+      "VmRSS": 372128
+    },
+    "vmhwm_peak": 372128
+  },
+  "device_sample_interval_sec": 0.2,
+  "device_samples": [
+    {
+      "t_sec": 0.6,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 1.28,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 2.14,
+      "device_used_mb": 1863
+    },
+    {
+      "t_sec": 2.92,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 3.7,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 4.38,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 5.15,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 5.94,
+      "device_used_mb": 1863
+    },
+    {
+      "t_sec": 6.6,
+      "device_used_mb": 1865
+    },
+    {
+      "t_sec": 7.38,
+      "device_used_mb": 1864
+    },
+    {
+      "t_sec": 8.01,
+      "device_used_mb": 1864
+    }
+  ],
+  "caveats": [
+    "npu-smi Memory-Usage is whole-device (runtime reserved + other processes), 1 MB resolution; only in-process deltas are attributable to this model",
+    "0.2 s polling may miss sub-interval spikes; reported peak is a lower bound",
+    "host VmHWM is process-lifetime peak RSS, includes numpy/ACL libs, not model-only"
+  ]
+}

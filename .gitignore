@@ -12,3 +12,4 @@ __pycache__/
 # 入库的是评分汇总（r13_map_coco.json / r14_map_coco.json 等），不是逐框明细
 results/doc/*_coco_det_*.json
 results/doc/r13_coco_det_*.json
+results/doc/r12_fp16_det/

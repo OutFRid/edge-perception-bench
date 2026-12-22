@@ -1,0 +1,102 @@
+{
+  "round": "R12",
+  "date": "2026-12-22",
+  "tag": "yolov8n_ca_sppf",
+  "om": "/root/epb/models/yolov8n_ca_sppf.om",
+  "om_file_mb": 6.98,
+  "iters": 600,
+  "warmup": 50,
+  "exec_seconds": 9.85,
+  "fps": 60.9,
+  "input_bytes": [
+    4915200
+  ],
+  "output_bytes": [
+    2822400
+  ],
+  "device_mem_mb": {
+    "total": 3513,
+    "idle_before_init": 2556,
+    "after_acl_init": 2732,
+    "after_model_load": 2783,
+    "peak_during_exec": 2796,
+    "after_unload": 2753,
+    "delta_load_minus_idle": 227,
+    "delta_peak_minus_idle": 240
+  },
+  "host_mem_kb": {
+    "before_init": {
+      "VmHWM": 102240,
+      "VmRSS": 102240
+    },
+    "during_exec": {
+      "VmHWM": 375092,
+      "VmRSS": 375092
+    },
+    "vmhwm_peak": 375092
+  },
+  "device_sample_interval_sec": 0.2,
+  "device_samples": [
+    {
+      "t_sec": 0.47,
+      "device_used_mb": 2796
+    },
+    {
+      "t_sec": 1.26,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 1.95,
+      "device_used_mb": 2796
+    },
+    {
+      "t_sec": 2.75,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 3.54,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 4.34,
+      "device_used_mb": 2796
+    },
+    {
+      "t_sec": 5.02,
+      "device_used_mb": 2796
+    },
+    {
+      "t_sec": 5.74,
+      "device_used_mb": 2796
+    },
+    {
+      "t_sec": 6.45,
+      "device_used_mb": 2796
+    },
+    {
+      "t_sec": 7.27,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 8.06,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 8.79,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 9.57,
+      "device_used_mb": 2795
+    },
+    {
+      "t_sec": 10.34,
+      "device_used_mb": 2795
+    }
+  ],
+  "caveats": [
+    "npu-smi Memory-Usage is whole-device (runtime reserved + other processes), 1 MB resolution; only in-process deltas are attributable to this model",
+    "0.2 s polling may miss sub-interval spikes; reported peak is a lower bound",
+    "host VmHWM is process-lifetime peak RSS, includes numpy/ACL libs, not model-only"
+  ]
+}
