@@ -1,0 +1,74 @@
+[
+  {
+    "tag": "r16longbase",
+    "scope": "no_calib_5000",
+    "classes": "all",
+    "mAP_50_95": 29.48,
+    "mAP_50": 43.15,
+    "mAP_75": 31.67,
+    "AP_small": 13.87,
+    "AP_medium": 31.89,
+    "AP_large": 41.28,
+    "n_dets": 1048656
+  },
+  {
+    "tag": "r16longbase",
+    "scope": "no_calib_5000",
+    "classes": "person",
+    "mAP_50_95": 48.71,
+    "mAP_50": 73.74,
+    "mAP_75": 52.15,
+    "AP_small": 26.3,
+    "AP_medium": 57.43,
+    "AP_large": 71.67,
+    "n_dets": 1048656
+  },
+  {
+    "tag": "r16longbase",
+    "scope": "full_5000",
+    "classes": "all",
+    "mAP_50_95": 29.48,
+    "mAP_50": 43.15,
+    "mAP_75": 31.67,
+    "AP_small": 13.87,
+    "AP_medium": 31.89,
+    "AP_large": 41.28,
+    "n_dets": 1048656
+  },
+  {
+    "tag": "r16longca",
+    "scope": "no_calib_5000",
+    "classes": "all",
+    "mAP_50_95": 29.68,
+    "mAP_50": 43.4,
+    "mAP_75": 31.96,
+    "AP_small": 13.26,
+    "AP_medium": 32.14,
+    "AP_large": 41.15,
+    "n_dets": 1020819
+  },
+  {
+    "tag": "r16longca",
+    "scope": "no_calib_5000",
+    "classes": "person",
+    "mAP_50_95": 48.83,
+    "mAP_50": 73.42,
+    "mAP_75": 52.43,
+    "AP_small": 26.05,
+    "AP_medium": 57.43,
+    "AP_large": 72.28,
+    "n_dets": 1020819
+  },
+  {
+    "tag": "r16longca",
+    "scope": "full_5000",
+    "classes": "all",
+    "mAP_50_95": 29.68,
+    "mAP_50": 43.4,
+    "mAP_75": 31.96,
+    "AP_small": 13.26,
+    "AP_medium": 32.14,
+    "AP_large": 41.15,
+    "n_dets": 1020819
+  }
+]
