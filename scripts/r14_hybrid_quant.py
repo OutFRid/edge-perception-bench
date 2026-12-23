@@ -25,6 +25,8 @@ GROUPS = {
     "h2_p5_head": r"/model\.(9|1[6-9]|2[0-2])/",
     # 只回退输入侧 stem 与首个 C2f（model.0/1/2）
     "h4_stem": r"/model\.(0|1|2)/",
+    # R14 T4 贪心组合：head + stem（h1 ∪ h4， disjoint 层组）
+    "h1h4_head_stem": r"/model\.(22|0|1|2)/",
 }
 
 ap = argparse.ArgumentParser()

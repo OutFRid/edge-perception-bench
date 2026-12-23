@@ -1,0 +1,53 @@
+{
+  "method": "greedy over measured single-group sensitivity (R11 mAP + R13 CI p50)",
+  "baseline": {
+    "full_int8_mAP": 36.31,
+    "fp32_mAP": 36.74,
+    "int8_loss": 0.43,
+    "int8_p50_ms": 11.41
+  },
+  "budget_pct": 7.0,
+  "table": {
+    "h1_head": {
+      "mAP": 36.64,
+      "recovery": 0.33,
+      "recovery_pct_of_loss": 76.7,
+      "p50_ms": 12.184,
+      "cost_pct_raw": 6.78,
+      "cost_pct_used": 6.78,
+      "superset_of": null,
+      "drift_note": null,
+      "greedy": "select: marginal=0.33"
+    },
+    "h2_p5_head": {
+      "mAP": 36.6,
+      "recovery": 0.29,
+      "recovery_pct_of_loss": 67.4,
+      "p50_ms": 12.056,
+      "cost_pct_raw": 5.66,
+      "cost_pct_used": 5.66,
+      "superset_of": "h1_head",
+      "drift_note": null,
+      "greedy": "skip: marginal=-0.04"
+    },
+    "h4_stem": {
+      "mAP": 36.36,
+      "recovery": 0.05,
+      "recovery_pct_of_loss": 11.6,
+      "p50_ms": 11.276,
+      "cost_pct_raw": -1.17,
+      "cost_pct_used": 0.0,
+      "superset_of": null,
+      "drift_note": "R13 p50 低于全 INT8 属轮间漂移，成本按 0 计",
+      "greedy": "select: marginal=0.05"
+    }
+  },
+  "selected": [
+    "h1_head",
+    "h4_stem"
+  ],
+  "predicted_mAP": 36.69,
+  "predicted_cost_pct": 6.78,
+  "verify_combo": "h1h4_head_stem",
+  "additivity_assumption": "disjoint 组恢复加和；板端实测裁决该假设"
+}

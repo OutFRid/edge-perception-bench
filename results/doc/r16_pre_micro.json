@@ -1,0 +1,20 @@
+{
+  "clip": "gA_1_s1_2019-03-08T09;31;15+01;00_rgb_mosaic.avi",
+  "frame_wh": [
+    1280,
+    720
+  ],
+  "resize_wh": [
+    640,
+    360
+  ],
+  "ms_mean": {
+    "cv_resize": 3.007,
+    "cv_full_letterbox": 20.964,
+    "dvpp_full_letterbox": 21.508,
+    "h2d_pack_memcpy": 0.717,
+    "vpc_resize_sync": 0.637,
+    "d2h_memcpy": 0.15,
+    "paste_norm_host": 17.014
+  }
+}

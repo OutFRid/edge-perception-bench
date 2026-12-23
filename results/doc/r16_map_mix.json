@@ -1,0 +1,38 @@
+[
+  {
+    "tag": "r16h1h4",
+    "scope": "no_calib_4700",
+    "classes": "all",
+    "mAP_50_95": 36.59,
+    "mAP_50": 51.44,
+    "mAP_75": 39.93,
+    "AP_small": 17.61,
+    "AP_medium": 40.29,
+    "AP_large": 51.8,
+    "n_dets": 852124
+  },
+  {
+    "tag": "r16h1h4",
+    "scope": "no_calib_4700",
+    "classes": "person",
+    "mAP_50_95": 52.65,
+    "mAP_50": 76.74,
+    "mAP_75": 56.6,
+    "AP_small": 28.63,
+    "AP_medium": 62.1,
+    "AP_large": 76.4,
+    "n_dets": 852124
+  },
+  {
+    "tag": "r16h1h4",
+    "scope": "full_5000",
+    "classes": "all",
+    "mAP_50_95": 36.64,
+    "mAP_50": 51.52,
+    "mAP_75": 39.94,
+    "AP_small": 17.56,
+    "AP_medium": 40.26,
+    "AP_large": 51.5,
+    "n_dets": 852124
+  }
+]

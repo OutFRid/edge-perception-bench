@@ -1,0 +1,45 @@
+{
+  "om": "/root/epb/models/r14_yolov8n_q12.om",
+  "pre": "dvpp",
+  "n_clips": 2,
+  "target_fps": 30.0,
+  "seconds": 120.1,
+  "frames_arrived": 7165,
+  "frames_done": 2028,
+  "frames_dropped_overwrite": 5135,
+  "drop_rate_pct": 71.67,
+  "throughput_fps_total": 16.89,
+  "throughput_fps_per_stream": 8.44,
+  "realtime_achieved_pct": 28.15,
+  "stage_ms": {
+    "pre": {
+      "mean": 26.76,
+      "p95": 52.99
+    },
+    "infer": {
+      "mean": 24.61,
+      "p95": 35.96
+    },
+    "post": {
+      "mean": 7.78,
+      "p95": 17.95
+    },
+    "e2e": {
+      "mean": 59.17,
+      "p95": 99.39
+    }
+  },
+  "e2e_latency_ms": {
+    "p50": 50.83,
+    "p95": 99.43,
+    "p99": 114.41
+  },
+  "supply_fps_per_stream": 59.17,
+  "decode_ms_mean": 12.36,
+  "pre_numeric_check_vs_cv2": {
+    "max_abs_diff": 0,
+    "mean_abs_diff": 0.0,
+    "pixels_mismatch_gt2": 0
+  },
+  "producer_errors": []
+}
