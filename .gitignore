@@ -17,3 +17,15 @@ results/doc/r15_ca_det/
 results/doc/r16_mix_det/
 results/doc/r16_abl_det/
 results/doc/r16_long_det/
+
+# C++ build artifacts
+cpp/build/
+cpp/build-*/
+cpp/cmake-build-*/
+*.o
+*.a
+*.so
+*.exe
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
