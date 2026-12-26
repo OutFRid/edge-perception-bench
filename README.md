@@ -27,6 +27,11 @@
 - [x] INT8 量化对比：7 组 PTQ 策略 + 两条 NPU 路线上板 + 混合量化 Pareto（R5–R8/R11）
 - [x] 延时 / 功耗 / 精度 可视化（R9/R10/R11，`results/figures/fig1–fig14`）
 - [x] **技术报告初稿**：《8TOPS 边缘设备上感知推理的性能瓶颈分析》（R10，2026-12-16）
+- [x] 跨平台映射表 ACL ↔ TensorRT ↔ SNPE（R11，2026-12-16）
+- [x] Bootstrap CI 五档 + 内存 device/Host 双口径 + **FP16 无损档**（R12，2026-12-22）
+- [x] 十一模型延时 CI 矩阵（板端 raw 重跑）+ CA 插入训练对照裁决（R13，2026-12-23）
+- [x] 插入消融五臂 / 训练长度复核 / DVPP 迁移 / 混合精度贪心（R14，2026-12-23）
+- [x] **C++ 版流水线骨架** `cpp/`：RAII 封装 + SPSC 环形队列 + 零依赖测试（W1，2026-12-24）
 
 > 📅 完整周度排期与进度追踪见 **[docs/项目日历.md](docs/项目日历.md)**，每周更新一条周志（`docs/weekly/`）。
 > 项目于 2026-07-21 ~ 10-03 因故停摆，2026-10-04 起重新基线推进。
@@ -40,6 +45,10 @@
 | MobileNetV3-Small | 224×224 | 2.5M | —（分类模型，无 ImageNet 绝对锚点） | **1.64 → 1.84 ms**（INT8 反而慢 12.3%） | 分类基线；小模型受固定开销支配 |
 
 *数据来源：`results/doc/r13_map_coco.json`、`r14_map_coco.json`、`r14_latency_ext.json`（板端 bench 口径，5 轮×200 iters）。完整测量口径与机制分析见 [docs/技术报告-8TOPS边缘感知推理性能瓶颈分析.md](docs/技术报告-8TOPS边缘感知推理性能瓶颈分析.md)。*
+
+**FP16 中间档（R12）**：yolov8n FP16 OM（6.83MB）mAP 与 FP32 **逐位一致**（36.74 / 51.69），延时 p50 11.360ms（+12.78%，CI [+12.70, +12.90]），**快于 INT8 AMCT（11.452ms，+11.88%）且 CI 不重叠** → 该 NPU 上量化不是唯一加速路径。
+
+**内存（R12）**：device Δpeak 235–241MB 与权重位宽几乎无关（OM 文件大小差近 3 倍），内存由 runtime workspace + I/O 缓冲主导 → **权重位宽不是内存变量**；Host 侧 VmHWM 363–366MB 档间差 ≤3MB，device / Host 双口径必须分开报。
 
 ## 环境配置
 
@@ -94,6 +103,13 @@ edge-perception-bench/
 │   ├── 跨平台映射表-ACL-TensorRT-SNPE.md  # 三家边缘栈概念与 profiling 工具对照
 │   ├── DK网络持久化配置.md    # usb0 静态 IP 持久化根因与方案
 │   └── weekly/                # 每周一条周志
+├── cpp/                       # C++ 版 E2E 流水线（W1 骨架起，见 cpp/README.md）
+│   ├── CMakeLists.txt
+│   ├── include/epb/           # acl_error / device_buffer / ring_queue
+│   ├── src/
+│   ├── tests/                 # 零依赖测试 + SPSC 并发压测（配 TSan）
+│   ├── tools/bench_e2e.cpp
+│   └── README.md
 ├── scripts/
 │   ├── board/                 # 板子侧网络持久化（watchdog + 一键安装）
 │   ├── check_env.py           # 环境检测
